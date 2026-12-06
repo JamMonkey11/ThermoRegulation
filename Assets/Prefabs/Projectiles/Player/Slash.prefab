@@ -110,7 +110,7 @@ MonoBehaviour:
   friendly: 1
   pierce: 1
   movementSpeed: 0
-  lifeSpan: 1000
+  lifeSpan: 0.1
   startingOffset: 1
 --- !u!61 &489104910815296012
 BoxCollider2D:
