@@ -18,12 +18,12 @@
                 },
                 {
                     "name": "Attack",
-                    "type": "Button",
+                    "type": "Value",
                     "id": "664966e8-6cc3-4d4a-ba9f-e3076b1c7583",
-                    "expectedControlType": "",
+                    "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false,
+                    "initialStateCheck": true,
                     "priority": 0
                 }
             ],
@@ -84,15 +84,37 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "",
-                    "id": "bec9bdde-1b77-4f4d-8066-ae76a1aef1ee",
+                    "name": "Mouse Binding",
+                    "id": "083e60a9-bce8-41cb-910c-3eb74cfb6280",
+                    "path": "OneModifier",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Attack",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "modifier",
+                    "id": "14a6277c-14d1-4d24-a6a4-e41f229092ad",
                     "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "Attack",
                     "isComposite": false,
-                    "isPartOfComposite": false
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "binding",
+                    "id": "fa6c7214-f5fa-4fdd-8b7a-ca7700f964f2",
+                    "path": "<Mouse>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Attack",
+                    "isComposite": false,
+                    "isPartOfComposite": true
                 }
             ]
         }
