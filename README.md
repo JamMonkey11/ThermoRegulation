@@ -8,4 +8,4 @@
 * Replay value where you try to beat it again while keeping the heat higher
 
 # TODO:
-[ ] Make the game
+- [ ] Make the game
