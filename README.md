@@ -1,13 +1,19 @@
 # Idea
-* Roguelike
-* Robotic or Steampunk?
-* Escaping from within a machine with different escape methods
-* Heat mechanic where difficulty increases with heat (approaches eleven!!)
-* Ice cubes or something else can be used to help it cool down etc.
-* Higher heat yields higher rewards
-* Replay value where you try to beat it again while keeping the heat higher
-* Health system where you lose if you run out of health, when heat reaches 11 then you automatically take damage (so you want to keep the heat below 11)
-* When you reach a certain amount of XP/killing enemies you get to choose between a few different upgrades
+
+* Gameplay
+  * Heat mechanic (approaches eleven!!)
+    * Higher heat yields higher rewards but also increases difficulty
+    * Enemies or something increase the heat
+    * Ice cubes or something else can be used to help it cool down etc.
+  * Health system where you lose if you run out of health, when heat reaches 11 then you automatically take damage (so you want to keep the heat below 11)
+  * When you reach a certain amount of XP/killing enemies you get to choose between a few different upgrades
+  * Roguelike ?
+  * Replay value where you try to beat it again while keeping the heat higher
+
+* Theme/story
+  * Escaping from within a machine with different escape methods
+  * Robotic or Steampunk?
+
 
 # TODO:
 * Gameplay Features
@@ -47,11 +53,11 @@
 * Concept
 - [ ] Finalise idea of what the heatsource is
 - [ ] Decide on methods of cooling down 
-- [ ] Decide win condition(s) (time?, escape?)
+- [ ] Decide win condition(s) (time?, escape?) if any
 - [ ] Decide what rewards are (probably money but maybe others?)
 - [ ] Decide how rewards are determined
 - [ ] Decide how many "rounds" there will be
-
+- [ ] Decide how levels will be implemented (e.g. multiple levels, randomly generated levels)
 
 * Make the game
 - [X] Start the game
