@@ -41,7 +41,7 @@
 - [ ] Play session time (?)
 
 * Art
-- [ ] Make final decision on palette
+- [X] Make final decision on palette (Paradise-30)
 - [ ] Decide pixel density / resolution (try to keep everything to scale with eachother)
 - [ ] Player design
 - [ ] Heat source
