@@ -19,7 +19,7 @@
 * Gameplay Features
 - [X] Enemy interactions
 - [X] Enemy pathfinding (maybe they just run at player)
-- [ ] Enemy attacking
+- [X] Enemy attacking
 - [ ] Enemy spawning
 - [ ] Basic heat system (1-11)
 - [X] Enemy health system
@@ -63,3 +63,4 @@
 - [X] Start the game
 - [ ] Make the game
 - [ ] Publish the game :D
+- [ ] Update the game

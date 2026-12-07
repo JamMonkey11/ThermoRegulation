@@ -5,10 +5,10 @@ public class EnemyLogic : MonoBehaviour
     [SerializeField] float startingHealth, movementSpeed, attackSpeed;
     [SerializeField] GameObject projectile;
 
-    [SerializeField] float chaseDistance, attackDistance; // Chase must be greater than attack
+    [SerializeField] float chaseMaxDistance, chaseMinDistance, fleeDistance, attackDistance; // Chase must be greater than attack
 
-    private float currentHealth;
-    private bool chasingPlayer, attackingPlayer;
+    private float currentHealth, nextAttack = 0;
+    private bool chasingPlayer, fleeingPlayer, attackingPlayer;
     Rigidbody2D rb;
 
     public void TakeDamage(float damageTaken, Vector2 knockbackForce)
@@ -31,7 +31,7 @@ public class EnemyLogic : MonoBehaviour
 
     void FixedUpdate()
     {
-        chasingPlayer = attackingPlayer = false;
+        chasingPlayer = attackingPlayer = fleeingPlayer = false;
 
         Vector3 playerPosition = PlayerController.instance.gameObject.transform.position;
         Vector2 normalizedRelativePosition = (playerPosition - transform.position).normalized; // Vector with length 1
@@ -39,19 +39,31 @@ public class EnemyLogic : MonoBehaviour
         LayerMask sightMask = LayerMask.GetMask("Player", "Environment"); // Enemy can only see Player & Environment
 
         // playerSight is a raycast from current position to the player
-        RaycastHit2D playerSight = Physics2D.Raycast(transform.position, normalizedRelativePosition, chaseDistance, sightMask);
+        RaycastHit2D playerSight = Physics2D.Raycast(transform.position, normalizedRelativePosition, chaseMaxDistance, sightMask);
 
         if(playerSight)
         {
             GameObject hitObject = playerSight.collider.gameObject;
             if(hitObject.tag == "Player")
             {
-                chasingPlayer = playerSight.distance <= chaseDistance; 
-                attackingPlayer = playerSight.distance <= attackDistance;
+                float playerDistance = playerSight.distance;
+                fleeingPlayer = playerDistance <= fleeDistance;
+                if(!fleeingPlayer) chasingPlayer = playerDistance <= chaseMaxDistance && playerDistance > chaseMinDistance;
+                attackingPlayer = playerDistance <= attackDistance;
             }
         }
 
+        if(fleeingPlayer) rb.AddForce(-normalizedRelativePosition * movementSpeed);
         if(chasingPlayer) rb.AddForce(normalizedRelativePosition * movementSpeed);
-        if(attackingPlayer) return; // Attack player
+        if(attackingPlayer && nextAttack <= Time.time)
+        {
+            float fireDirection = Mathf.Atan2(normalizedRelativePosition.y, normalizedRelativePosition.x) * Mathf.Rad2Deg;
+
+            GameObject newProjectile = Instantiate(
+                projectile, transform.position, 
+                Quaternion.AngleAxis(fireDirection, Vector3.forward)
+            );
+            nextAttack = Time.time + attackSpeed;
+        }
     }
 }

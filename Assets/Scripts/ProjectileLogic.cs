@@ -17,7 +17,7 @@ public class ProjectileLogic : MonoBehaviour
 
     void FixedUpdate()
     {
-        transform.position += transform.right * movementSpeed;
+        transform.position += transform.right * movementSpeed * Time.fixedDeltaTime;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
