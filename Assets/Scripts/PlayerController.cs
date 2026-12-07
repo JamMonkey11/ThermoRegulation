@@ -1,11 +1,11 @@
-using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Pool;
-using UnityEngine.UIElements;
 
 public class PlayerController : MonoBehaviour
 {
+    // Global singleton for player, can be got in all MonoBehaviour scripts
+    public static PlayerController instance {get; private set;}
+
     public Vector2 movementSpeed;
     public GameObject projectile;
 
@@ -39,7 +39,14 @@ public class PlayerController : MonoBehaviour
 
     private void Awake()
     {
-        
+        if(instance == null)
+        {
+            instance = this;
+        }else
+        {
+            Debug.Log("Two players in one scene, something has gone wrong!");
+        }
+
         rb = GetComponent<Rigidbody2D>();
     }
     private void FixedUpdate()
