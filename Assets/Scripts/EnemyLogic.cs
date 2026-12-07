@@ -7,7 +7,7 @@ public class EnemyLogic : MonoBehaviour
 
     [SerializeField] float chaseMaxDistance, chaseMinDistance, fleeDistance, attackDistance; // Chase must be greater than attack
 
-    private float currentHealth;
+    private float currentHealth, nextAttack = 0;
     private bool chasingPlayer, fleeingPlayer, attackingPlayer;
     Rigidbody2D rb;
 
@@ -55,6 +55,15 @@ public class EnemyLogic : MonoBehaviour
 
         if(fleeingPlayer) rb.AddForce(-normalizedRelativePosition * movementSpeed);
         if(chasingPlayer) rb.AddForce(normalizedRelativePosition * movementSpeed);
-        if(attackingPlayer) return; // Attack player
+        if(attackingPlayer && nextAttack <= Time.time)
+        {
+            float fireDirection = Mathf.Atan2(normalizedRelativePosition.y, normalizedRelativePosition.x) * Mathf.Rad2Deg;
+
+            GameObject newProjectile = Instantiate(
+                projectile, transform.position, 
+                Quaternion.AngleAxis(fireDirection, Vector3.forward)
+            );
+            nextAttack = Time.time + attackSpeed;
+        }
     }
 }

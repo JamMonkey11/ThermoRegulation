@@ -183,8 +183,8 @@ MonoBehaviour:
   startingHealth: 50
   movementSpeed: 20
   attackSpeed: 1
-  projectile: {fileID: 0}
+  projectile: {fileID: 5873971993535362381, guid: fd4523931a5f15249bcaba8bdfb24351, type: 3}
   chaseMaxDistance: 10
-  chaseMinDistance: 0
+  chaseMinDistance: 0.75
   fleeDistance: 0
-  attackDistance: 2
+  attackDistance: 1
