@@ -107,7 +107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   friendly: 0
-  persistOnNoPierce: 1
+  persistOnNoPierce: 0
   pierce: 1
   damageDealt: 10
   movementSpeed: 12

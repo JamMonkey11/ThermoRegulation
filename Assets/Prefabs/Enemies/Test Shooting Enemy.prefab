@@ -153,7 +153,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 5
   m_LinearDamping: 5
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -181,7 +181,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   startingHealth: 50
-  movementSpeed: 10
+  movementSpeed: 100
   attackSpeed: 1
   projectile: {fileID: 5873971993535362381, guid: 726fdee7e73bd634fa7a6cf24aa97f37, type: 3}
   chaseMaxDistance: 10
