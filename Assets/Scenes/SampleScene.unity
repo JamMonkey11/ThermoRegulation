@@ -657,6 +657,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5950209419244489081, guid: 624d1f1b03d0f0e4ea6ee737a142ba7c, type: 3}
+      propertyPath: m_LinearDamping
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 8087372539630558315, guid: 624d1f1b03d0f0e4ea6ee737a142ba7c, type: 3}
       propertyPath: m_Name
       value: Test Enemy

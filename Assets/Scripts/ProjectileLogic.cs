@@ -6,7 +6,7 @@ public class ProjectileLogic : MonoBehaviour
     [SerializeField] bool friendly; // Friendly projectiles hurt enemies not player, unfriendly projectiles do the opposite
     [SerializeField] bool persistOnNoPierce; // Should the projectile be destroyed or stay there as visual only 
     [SerializeField] private int pierce; // Pierce is how many targets can be hit before disappearing, -1 for infinite
-    [SerializeField] private float damageDealt, movementSpeed, lifeSpan, startingOffset; // LifeSpan in seconds
+    [SerializeField] private float damageDealt, movementSpeed, lifeSpan, startingOffset, knockbackStrength; // LifeSpan in seconds
 
     private int targetsHit;
 
@@ -32,7 +32,11 @@ public class ProjectileLogic : MonoBehaviour
                 // If the other object has EnemyLogic component... (referenced with the otherScript variable) 
                 if(otherObject.TryGetComponent<EnemyLogic>(out EnemyLogic otherScript))
                 {
-                    otherScript.TakeDamage(damageDealt); // Deal damage to target
+                    Vector2 positionDifference = otherObject.transform.position - this.transform.position;
+                    Vector2 knockbackDirection = positionDifference.normalized;
+                    Vector2 knockbackForce = knockbackDirection * knockbackStrength;
+ 
+                    otherScript.TakeDamage(damageDealt, knockbackForce); // Deal damage to target
                 }
             }
         }else

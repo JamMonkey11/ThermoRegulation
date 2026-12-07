@@ -113,6 +113,7 @@ MonoBehaviour:
   movementSpeed: 0
   lifeSpan: 0.25
   startingOffset: 1
+  knockbackStrength: 250
 --- !u!61 &489104910815296012
 BoxCollider2D:
   m_ObjectHideFlags: 0
