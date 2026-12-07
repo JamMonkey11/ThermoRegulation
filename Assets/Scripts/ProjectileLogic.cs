@@ -32,10 +32,7 @@ public class ProjectileLogic : MonoBehaviour
                 // If the other object has EnemyLogic component... (referenced with the otherScript variable) 
                 if(otherObject.TryGetComponent<EnemyLogic>(out EnemyLogic otherScript))
                 {
-                    Vector2 positionDifference = otherObject.transform.position - this.transform.position;
-                    Vector2 knockbackDirection = positionDifference.normalized;
-                    Vector2 knockbackForce = knockbackDirection * knockbackStrength;
- 
+                    Vector2 knockbackForce = transform.right * knockbackStrength; // Knockback in movement direction 
                     otherScript.TakeDamage(damageDealt, knockbackForce); // Deal damage to target
                 }
             }
