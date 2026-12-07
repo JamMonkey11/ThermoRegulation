@@ -12,7 +12,7 @@
 # TODO:
 * Gameplay Features
 - [X] Enemy interactions
-- [ ] Enemy pathfinding (maybe they just run at player)
+- [X] Enemy pathfinding (maybe they just run at player)
 - [ ] Enemy attacking
 - [ ] Enemy spawning
 - [ ] Basic heat system (1-11)
