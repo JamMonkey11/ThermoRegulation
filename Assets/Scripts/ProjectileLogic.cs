@@ -18,17 +18,12 @@ public class ProjectileLogic : MonoBehaviour
 
     void FixedUpdate()
     {
-        if(pierce <= 0)
-        {
-            Destroy(this.gameObject);
-        }
         transform.position += transform.right * movementSpeed;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         GameObject otherObject = other.gameObject;
-        Debug.Log(otherObject.tag);
         if(friendly)
         {
             if(otherObject.tag == "Enemy")
@@ -42,6 +37,11 @@ public class ProjectileLogic : MonoBehaviour
             {
                 --pierce; 
             }
+        }
+        
+        if(pierce <= 0)
+        {
+            Destroy(this.gameObject); // Remember OnDestroy()
         }
     }
 }
