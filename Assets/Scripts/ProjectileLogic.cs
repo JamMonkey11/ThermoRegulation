@@ -1,4 +1,3 @@
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class ProjectileLogic : MonoBehaviour
@@ -38,10 +37,7 @@ public class ProjectileLogic : MonoBehaviour
             }
         }else
         {
-            if(otherObject.tag == "Player")
-            {
-                --pierce; 
-            }
+            if(otherObject.tag == "Player") --pierce; 
         }
         
         if(pierce == 0)
