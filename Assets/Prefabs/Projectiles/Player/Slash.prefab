@@ -106,9 +106,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1a63a68f660ac640af72fbaa2ae9ae6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  damageDealt: 10
   friendly: 1
-  pierce: 1
+  persistOnNoPierce: 1
+  pierce: -1
+  damageDealt: 10
   movementSpeed: 0
   lifeSpan: 0.25
   startingOffset: 1

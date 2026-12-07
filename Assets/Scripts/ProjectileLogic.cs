@@ -2,18 +2,18 @@ using Unity.VisualScripting;
 using UnityEngine;
 
 public class ProjectileLogic : MonoBehaviour
-{
-    public float damageDealt; 
-    public bool friendly; // Friendly projectiles hurt enemies not player, unfriendly projectiles do the opposite
-    [SerializeField] private int pierce; // Pierce is how many targets can be hit before disappearing
-    [SerializeField] private float movementSpeed, lifeSpan, startingOffset; // LifeSpan in seconds
+{ 
+    [SerializeField] bool friendly; // Friendly projectiles hurt enemies not player, unfriendly projectiles do the opposite
+    [SerializeField] bool persistOnNoPierce; // Should the projectile be destroyed or stay there as visual only 
+    [SerializeField] private int pierce; // Pierce is how many targets can be hit before disappearing, -1 for infinite
+    [SerializeField] private float damageDealt, movementSpeed, lifeSpan, startingOffset; // LifeSpan in seconds
 
     private int targetsHit;
 
     void Start()
     {
-        transform.position += transform.right * startingOffset;
-        Destroy(this.gameObject, lifeSpan); // destroy this object after lifeSpan seconds
+        transform.position += transform.right * startingOffset; // transform.right is forwards based on rotation
+        Destroy(this.gameObject, lifeSpan); // Destroy this object after lifeSpan seconds
     }
 
     void FixedUpdate()
@@ -28,8 +28,12 @@ public class ProjectileLogic : MonoBehaviour
         {
             if(otherObject.tag == "Enemy")
             {
-                --pierce; 
-                Debug.Log(otherObject);
+                --pierce;
+                // If the other object has EnemyLogic component... (referenced with the otherScript variable) 
+                if(otherObject.TryGetComponent<EnemyLogic>(out EnemyLogic otherScript))
+                {
+                    otherScript.TakeDamage(damageDealt); // Deal damage to target
+                }
             }
         }else
         {
@@ -39,9 +43,20 @@ public class ProjectileLogic : MonoBehaviour
             }
         }
         
-        if(pierce <= 0)
+        if(pierce == 0)
         {
-            Destroy(this.gameObject); // Remember OnDestroy()
+            if(!persistOnNoPierce)
+            {
+                Destroy(this.gameObject); // Remember private void OnDestroy()
+            }
+            else
+            {
+                // If there is a Collider2D component... (referenced with the thisCollider variable) 
+                if(this.gameObject.TryGetComponent<Collider2D>(out Collider2D thisCollider))
+                {
+                    Destroy(thisCollider); 
+                }
+            }
         }
     }
 }

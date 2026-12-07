@@ -9,14 +9,16 @@
 
 # TODO:
 * Gameplay Features
-- [ ] Enemy interactions
+- [X] Enemy interactions
 - [ ] Enemy pathfinding (maybe they just run at player)
+- [ ] Enemy attacking
 - [ ] Enemy spawning
 - [ ] Basic heat system (1-11)
-- [ ] Health system
+- [X] Enemy health system
+- [ ] Player health system
 - [ ] Create levels
 - [ ] Shop (?)
-- [ ] Make weapon(s) (?)
+- [ ] Make weapon(s)
 
 * Technical
 - [ ] Pixel art import settings
@@ -49,5 +51,6 @@
 
 
 * Make the game
+- [X] Start the game
 - [ ] Make the game
 - [ ] Publish the game :D

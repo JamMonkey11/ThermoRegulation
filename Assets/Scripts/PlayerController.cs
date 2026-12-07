@@ -26,7 +26,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnAttack(InputAction.CallbackContext context)
     {
-        if(context.started) // if the player is starting attack...
+        if(context.started) // If the player is starting attack...
         {
             mouseScreenPosition = context.ReadValue<Vector2>(); // Value in pixels
             mouseWorldPosition = Camera.main.ScreenToWorldPoint(mouseScreenPosition); // Value in world coordinates
