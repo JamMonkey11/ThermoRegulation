@@ -6,6 +6,8 @@
 * Ice cubes or something else can be used to help it cool down etc.
 * Higher heat yields higher rewards
 * Replay value where you try to beat it again while keeping the heat higher
+* Health system where you lose if you run out of health, when heat reaches 11 then you automatically take damage (so you want to keep the heat below 11)
+* Money(? it could be called something else) where when you reach a certain amount you get to choose between a few different upgrades
 
 # TODO:
 * Gameplay Features
