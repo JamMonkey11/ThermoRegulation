@@ -8,4 +8,46 @@
 * Replay value where you try to beat it again while keeping the heat higher
 
 # TODO:
+* Gameplay Features
+- [ ] Enemy interactions
+- [ ] Enemy pathfinding (maybe they just run at player)
+- [ ] Enemy spawning
+- [ ] Basic heat system (1-11)
+- [ ] Health system
+- [ ] Create levels
+- [ ] Shop (?)
+- [ ] Make weapon(s) (?)
+
+* Technical
+- [ ] Pixel art import settings
+- [ ] Create control scheme
+- [ ] Level manager 
+- [ ] Audio manager
+
+* GUI
+- [ ] Visual heat indicator
+- [ ] Health indicator
+- [ ] Money (?) indicator
+
+* Art
+- [ ] Make final decision on palette
+- [ ] Decide pixel density / resolution (try to keep everything to scale with eachother)
+- [ ] Player design
+- [ ] Heat source
+- [ ] Environent visuals (tile map probably?)
+- [ ] Enemy designs
+- [ ] GUI designs
+- [ ] Projectile/attack visuals
+
+* Concept
+- [ ] Finalise idea of what the heatsource is
+- [ ] Decide on methods of cooling down 
+- [ ] Decide win condition(s) (time?, escape?)
+- [ ] Decide what rewards are (probably money but maybe others?)
+- [ ] Decide how rewards are determined
+- [ ] Decide how many "rounds" there will be
+
+
+* Make the game
 - [ ] Make the game
+- [ ] Publish the game :D
