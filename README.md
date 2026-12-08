@@ -48,7 +48,7 @@
 - [ ] Decide pixel density / resolution (try to keep everything to scale with eachother)
 - [ ] Player design
 - [ ] Heat source
-- [ ] Environent visuals (tile map probably?)
+- [ ] Environment visuals (tile map probably?)
 - [ ] Enemy designs
 - [ ] GUI designs
 - [ ] Projectile/attack visuals
