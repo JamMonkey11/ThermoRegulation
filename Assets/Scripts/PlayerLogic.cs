@@ -1,8 +1,11 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerLogic : MonoBehaviour
 {
     // Manage upgrades here 
+    public PlayerStatsObject statsObject;
     public float health;
     public Vector2 movementSpeed;
     public GameObject projectile;
@@ -10,21 +13,36 @@ public class PlayerLogic : MonoBehaviour
     public static PlayerLogic logicInstance {get; private set;}
     public static GameObject objectInstance {get; private set;}
 
+    public List<Upgrade> upgradeList = new List<Upgrade>();
+    public Upgrade tempUpgrade;
+
 
     void Awake()
     {
+        health = statsObject.maxHealth;
+        movementSpeed = statsObject.movementSpeed;
+
         if(logicInstance == null)  logicInstance = this;
         if(objectInstance == null)  objectInstance = this.gameObject;
+
+        AddUpgrade(tempUpgrade);
     }
 
-    public void TakeDamage(float damageTaken)
+    public void AddDamage(float damageAdded)
     {
-        health -= damageTaken;
+        health += damageAdded;
         if(health <= 0) Debug.Log("PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL");
+        if(health > statsObject.maxHealth) health = statsObject.maxHealth;
     }
 
     public void ShootProjectile(Quaternion shootDirection)
     {
         GameObject newProjectile = Instantiate(projectile, transform.position, shootDirection);
+    }
+
+    public void AddUpgrade(Upgrade inputUpgrade)
+    {
+        upgradeList.Add(inputUpgrade);
+        statsObject = inputUpgrade.OnActivate(statsObject);
     }
 }
