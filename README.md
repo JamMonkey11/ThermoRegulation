@@ -21,7 +21,7 @@
 - [X] Enemy pathfinding (maybe they just run at player)
 - [X] Enemy attacking
 - [ ] Enemy spawning
-- [ ] Basic heat system (1-11)
+- [X] Basic heat system (1-11)
 - [X] Enemy health system
 - [X] Player health system
 - [ ] Create levels
