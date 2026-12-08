@@ -3,12 +3,6 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
-    // Global singleton for player, can be got in all MonoBehaviour scripts
-    public static PlayerController instance {get; private set;}
-
-    public Vector2 movementSpeed;
-    public GameObject projectile;
-
     private Rigidbody2D rb;
     private Vector2 movementDirection;
     private Vector3 mouseScreenPosition, mouseWorldPosition;
@@ -29,28 +23,18 @@ public class PlayerController : MonoBehaviour
             Vector3 mouseRelativePosition = mouseWorldPosition - transform.position;
             float lookDirection = Mathf.Atan2(mouseRelativePosition.y, mouseRelativePosition.x) * Mathf.Rad2Deg;
 
-            GameObject newProjectile = Instantiate(
-                projectile, transform.position, 
-                Quaternion.AngleAxis(lookDirection, Vector3.forward)
-            );
+            // Handle projectile shooting in PlayerLogic
+            PlayerLogic.logicInstance.ShootProjectile(Quaternion.AngleAxis(lookDirection, Vector3.forward));
         }
     }
 
 
     private void Awake()
     {
-        if(instance == null)
-        {
-            instance = this;
-        }else
-        {
-            Debug.Log("Two players in one scene, something has gone wrong!");
-        }
-
         rb = GetComponent<Rigidbody2D>();
     }
     private void FixedUpdate()
     {
-        rb.linearVelocity = movementDirection * movementSpeed;
+        rb.linearVelocity = movementDirection * PlayerLogic.logicInstance.movementSpeed;
     }
 }

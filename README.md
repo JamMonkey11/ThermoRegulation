@@ -23,16 +23,19 @@
 - [ ] Enemy spawning
 - [ ] Basic heat system (1-11)
 - [X] Enemy health system
-- [ ] Player health system
+- [X] Player health system
 - [ ] Create levels
 - [ ] Shop (?)
 - [ ] Make weapon(s)
+- [ ] Make upgrades
 
 * Technical
 - [ ] Pixel art import settings
 - [ ] Create control scheme
 - [ ] Level manager 
 - [ ] Audio manager
+- [ ] Upgrade system
+- [ ] Tile system
 
 * GUI
 - [ ] Visual heat indicator

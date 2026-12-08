@@ -33,7 +33,7 @@ public class EnemyLogic : MonoBehaviour
     {
         chasingPlayer = attackingPlayer = fleeingPlayer = false;
 
-        Vector3 playerPosition = PlayerController.instance.gameObject.transform.position;
+        Vector3 playerPosition = PlayerLogic.objectInstance.transform.position;
         Vector2 normalizedRelativePosition = (playerPosition - transform.position).normalized; // Vector with length 1
 
         LayerMask sightMask = LayerMask.GetMask("Player", "Environment"); // Enemy can only see Player & Environment

@@ -37,7 +37,11 @@ public class ProjectileLogic : MonoBehaviour
             }
         }else
         {
-            if(otherObject.tag == "Player") --pierce; 
+            if(otherObject.tag == "Player") 
+            {
+                --pierce;
+                PlayerLogic.logicInstance.TakeDamage(damageDealt);
+            }
         }
         
         if(pierce == 0)
