@@ -269,8 +269,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc9ca05a21008264690b6d10caaeb9a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  smoothStrength: 75
-  lookAheadSize: 0.2
+  smoothStrength: 150
+  lookAheadSize: 2
+  followDistance: 0
 --- !u!1 &593219157
 GameObject:
   m_ObjectHideFlags: 0
