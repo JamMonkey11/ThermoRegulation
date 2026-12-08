@@ -41,7 +41,7 @@
 - [ ] Play session time (?)
 
 * Art
-- [ ] Make final decision on palette
+- [X] Make final decision on palette (Paradise-30)
 - [ ] Decide pixel density / resolution (try to keep everything to scale with eachother)
 - [ ] Player design
 - [ ] Heat source
@@ -53,11 +53,11 @@
 * Concept
 - [ ] Finalise idea of what the heatsource is
 - [ ] Decide on methods of cooling down 
-- [ ] Decide win condition(s) (time?, escape?) if any
-- [ ] Decide what rewards are (probably money but maybe others?)
-- [ ] Decide how rewards are determined
+- [ ] Decide win condition(s) (time?, escape?) if any (I think there should be a win condition as it is a roguelike, escaping makes sense if we have a series of rooms rather than one open space with a time goal (will end up as a vampire survivors clone)) - Nick
+- [ ] Decide what rewards are (Currency or exp, one could be for permanent upgrades, another could be for stuff to help you within the run)
+- [ ] Decide how rewards are determined (heat based?)
 - [ ] Decide how many "rounds" there will be
-- [ ] Decide how levels will be implemented (e.g. multiple levels, randomly generated levels)
+- [ ] Decide how levels will be implemented (e.g. multiple levels, randomly generated levels) (I think random generation has the most potential for replayability if we are able to implement it well (better than gmtk 2023))
 
 * Make the game
 - [X] Start the game
