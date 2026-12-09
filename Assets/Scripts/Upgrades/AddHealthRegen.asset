@@ -10,5 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 91b021fd6f0fde545a27bd9ece30cc39, type: 3}
-  m_Name: SpeedIncrease
+  m_Name: AddHealthRegen
   m_EditorClassIdentifier: Assembly-CSharp::SpeedIncrease
+  statChanged: 1
+  statType: 0
+  amount: 1

@@ -5,9 +5,9 @@ using UnityEngine;
 public class PlayerLogic : MonoBehaviour
 {
     // Manage upgrades here 
+    [SerializeField] private PlayerStatsObject baseStatsObject;
     public PlayerStatsObject statsObject;
-    public float health;
-    public Vector2 movementSpeed;
+    public float health, movementSpeed;
     public GameObject projectile;
 
     public static PlayerLogic logicInstance {get; private set;}
@@ -19,6 +19,7 @@ public class PlayerLogic : MonoBehaviour
 
     void Awake()
     {
+        statsObject = Instantiate(baseStatsObject);
         health = statsObject.maxHealth;
         movementSpeed = statsObject.movementSpeed;
 

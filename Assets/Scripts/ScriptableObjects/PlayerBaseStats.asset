@@ -12,4 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f98ad67a9d568e347b630a73cfdd1d9d, type: 3}
   m_Name: PlayerBaseStats
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStatsObject
-  maxHealth: 0
+  maxHealth: 100
+  healthRegen: 1
+  attackSpeed: 1
+  movementSpeed: 5
+  pointModifier: 1
