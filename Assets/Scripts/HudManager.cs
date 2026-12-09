@@ -1,0 +1,36 @@
+using UnityEngine;
+using TMPro;
+using System.Drawing;
+
+public class HudManager : MonoBehaviour
+{
+    public static HudManager instance {get; private set;}
+
+    public TMP_Text healthText, heatText, pointText, goldText, timerText;
+
+    void Awake()
+    {
+        if(instance == null)  instance = this;
+    }
+
+    public void SetHealth(float currentHealth, float maxHealth)
+    {
+        healthText.SetText("{0}/{1}", currentHealth, maxHealth);
+    }
+    public void SetHeat(float trueHeat, float intHeat)
+    {
+        heatText.SetText("{0}", intHeat);
+    }
+    public void SetTimer(float time)
+    {
+        float seconds = time % 60;
+        int minutes = Mathf.FloorToInt(time / 60);
+        if(minutes > 0)
+        {
+            timerText.SetText("{0}:{1:00.00}", minutes, seconds);
+        }else
+        {
+            timerText.SetText("{0:0.00}", seconds);
+        }
+    }
+}

@@ -33,16 +33,17 @@
 * Technical
 - [ ] Pixel art import settings
 - [X] Create control scheme
-- [ ] Level manager 
+- [X] Level manager
+- [ ] Level generation 
 - [ ] Audio manager
 - [ ] Upgrade system
 - [ ] Tile system
 
 * GUI
-- [ ] Visual heat indicator
-- [ ] Health indicator
-- [ ] Money/points (?) indicator
-- [ ] Play session time (?)
+- [X] Visual heat indicator
+- [X] Health indicator
+- [X] Money/points (?) indicator
+- [X] Play session time (?)
 
 * Art
 - [X] Make final decision on palette (Paradise-30)
