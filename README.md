@@ -28,10 +28,11 @@
 - [ ] Shop (?)
 - [ ] Make weapon(s)
 - [ ] Make upgrades
+- [ ] Interacterable objects
 
 * Technical
 - [ ] Pixel art import settings
-- [ ] Create control scheme
+- [X] Create control scheme
 - [ ] Level manager 
 - [ ] Audio manager
 - [ ] Upgrade system
@@ -67,3 +68,4 @@
 - [ ] Make the game
 - [ ] Publish the game :D
 - [ ] Update the game
+- [ ] Create paid DLC for the game

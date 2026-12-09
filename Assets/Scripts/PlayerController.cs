@@ -7,6 +7,8 @@ public class PlayerController : MonoBehaviour
     private Vector2 movementDirection;
     private Vector3 mouseScreenPosition, mouseWorldPosition;
 
+    private bool interactKeyHeld;
+
     // Input events get called when a action is started, changed or ended
     public void OnMove(InputAction.CallbackContext context)
     {
@@ -26,6 +28,13 @@ public class PlayerController : MonoBehaviour
             // Handle projectile shooting in PlayerLogic
             PlayerLogic.logicInstance.ShootProjectile(Quaternion.AngleAxis(lookDirection, Vector3.forward));
         }
+    }
+
+    public void OnInteract(InputAction.CallbackContext context)
+    {
+        if(context.started) interactKeyHeld = true;
+        if(context.canceled) interactKeyHeld = false;
+        // Interactions can be done with triggers, put that here
     }
 
 
