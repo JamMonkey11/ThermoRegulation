@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: TEST_Player_0
+  m_Name: TEST_Floor
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
   m_Sprite: {fileID: -8792686192643776456, guid: b2b7a74f6fef5f843b8c1a86f3faa037, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

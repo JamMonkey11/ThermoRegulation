@@ -20,7 +20,7 @@
 - [X] Enemy interactions
 - [X] Enemy pathfinding (maybe they just run at player)
 - [X] Enemy attacking
-- [ ] Enemy spawning
+- [X] Enemy spawning
 - [X] Basic heat system (1-11)
 - [X] Enemy health system
 - [X] Player health system
@@ -38,6 +38,7 @@
 - [ ] Audio manager
 - [ ] Upgrade system
 - [X] Tile system
+- [ ] Animations
 
 * GUI
 - [X] Visual heat indicator
@@ -50,7 +51,7 @@
 - [X] Decide pixel density / resolution (try to keep everything to scale with eachother) (16x16)
 - [ ] Player design
 - [ ] Heat source
-- [ ] Environment visuals (tile map probably?)
+- [ ] Environment visuals (tile map)
 - [ ] Enemy designs
 - [ ] GUI designs
 - [ ] Projectile/attack visuals
@@ -71,3 +72,4 @@
 - [ ] Update the game
 - [ ] Create paid DLC for the game
 - [ ] Release HD remaster
+- [ ] Layoff hundereds after commercial failure of HD remaster

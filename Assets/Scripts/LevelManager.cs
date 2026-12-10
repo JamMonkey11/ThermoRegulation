@@ -12,6 +12,7 @@ public class LevelManager : MonoBehaviour
     public void AddHeat(float heatValue) 
     {
         heat += heatValue;
+        // Keep heat between max and min values
         if(heat > maxHeat) heat = maxHeat;
         if(heat < minHeat) heat = minHeat;
 
@@ -33,8 +34,8 @@ public class LevelManager : MonoBehaviour
     void Update()
     {
         AddHeat(Time.deltaTime / heatIncrementTime);
+        
         timer += Time.deltaTime;
-
         HudManager.instance.SetTimer(timer);
     }
 }
