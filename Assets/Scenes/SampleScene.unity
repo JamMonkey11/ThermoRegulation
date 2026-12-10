@@ -2415,11 +2415,11 @@ Tilemap:
   - first: {x: -8, y: -9, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
+      m_TileObjectToInstantiateIndex: 0
       dummyAlignment: 0
       m_AllTileFlags: 1
   - first: {x: -7, y: -9, z: 0}
@@ -3255,11 +3255,11 @@ Tilemap:
   - first: {x: 4, y: -6, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
+      m_TileObjectToInstantiateIndex: 0
       dummyAlignment: 0
       m_AllTileFlags: 1
   - first: {x: 5, y: -6, z: 0}
@@ -5275,11 +5275,11 @@ Tilemap:
   - first: {x: -10, y: 3, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
+      m_TileObjectToInstantiateIndex: 0
       dummyAlignment: 0
       m_AllTileFlags: 1
   - first: {x: -9, y: 3, z: 0}
@@ -5815,11 +5815,11 @@ Tilemap:
   - first: {x: -4, y: 5, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
+      m_TileObjectToInstantiateIndex: 0
       dummyAlignment: 0
       m_AllTileFlags: 1
   - first: {x: -3, y: 5, z: 0}
@@ -6895,11 +6895,11 @@ Tilemap:
   - first: {x: 8, y: 9, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 1
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
+      m_TileObjectToInstantiateIndex: 0
       dummyAlignment: 0
       m_AllTileFlags: 1
   - first: {x: 9, y: 9, z: 0}
@@ -7415,18 +7415,24 @@ Tilemap:
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
-    m_RefCount: 484
+    m_RefCount: 479
     m_Data: {fileID: 11400000, guid: 13d76cde31d6770478af84c48cf7cbb5, type: 2}
   - serializedVersion: 2
     m_RefCount: 92
     m_Data: {fileID: 11400000, guid: 485bff6e1849e114a83c50e39211d29e, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 5
+    m_Data: {fileID: 11400000, guid: 4bca076448d8d064aaf97674d36b03f2, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 92
     m_Data: {fileID: -8792686192643776456, guid: 1d7e7e156e9815f4b9d7fdf1e646798d, type: 3}
   - serializedVersion: 2
-    m_RefCount: 484
+    m_RefCount: 479
     m_Data: {fileID: -8792686192643776456, guid: b2b7a74f6fef5f843b8c1a86f3faa037, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 5
+    m_Data: {fileID: -8792686192643776456, guid: ea7affcbc7ce39e45b99e27ebfe04a85, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 576
@@ -7453,8 +7459,8 @@ Tilemap:
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray:
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 8087372539630558315, guid: 624d1f1b03d0f0e4ea6ee737a142ba7c, type: 3}
+    m_RefCount: 5
+    m_Data: {fileID: 4917493474792288053, guid: 641f9de39b7aae24daf81f3eb2e177e5, type: 3}
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Origin: {x: -16, y: -16, z: 0}
@@ -7738,6 +7744,7 @@ GameObject:
   - component: {fileID: 2139399983}
   - component: {fileID: 2139399982}
   - component: {fileID: 2139399984}
+  - component: {fileID: 2139399985}
   m_Layer: 0
   m_Name: Level Manager
   m_TagString: Untagged
@@ -7796,6 +7803,18 @@ MonoBehaviour:
   pointText: {fileID: 1552570640}
   goldText: {fileID: 1266177471}
   timerText: {fileID: 1530681231}
+--- !u!114 &2139399985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2139399981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc649adf275969445b1917abe96c9b89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
