@@ -31,13 +31,13 @@
 - [ ] Interacterable objects
 
 * Technical
-- [ ] Pixel art import settings
+- [X] Pixel art import settings
 - [X] Create control scheme
 - [X] Level manager
 - [ ] Level generation 
 - [ ] Audio manager
 - [ ] Upgrade system
-- [ ] Tile system
+- [X] Tile system
 
 * GUI
 - [X] Visual heat indicator
@@ -47,7 +47,7 @@
 
 * Art
 - [X] Make final decision on palette (Paradise-30)
-- [ ] Decide pixel density / resolution (try to keep everything to scale with eachother)
+- [X] Decide pixel density / resolution (try to keep everything to scale with eachother) (16x16)
 - [ ] Player design
 - [ ] Heat source
 - [ ] Environment visuals (tile map probably?)
@@ -70,3 +70,4 @@
 - [ ] Publish the game :D
 - [ ] Update the game
 - [ ] Create paid DLC for the game
+- [ ] Release HD remaster
