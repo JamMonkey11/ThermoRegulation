@@ -268,6 +268,8 @@ GameObject:
   - component: {fileID: 463696652}
   - component: {fileID: 463696651}
   - component: {fileID: 463696650}
+  - component: {fileID: 463696654}
+  - component: {fileID: 463696655}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -365,6 +367,82 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &463696654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 463696649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74d03f3b827c9144b91aa99fc26eb192, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  healthText: {fileID: 780461322}
+  heatText: {fileID: 2096571846}
+  pointText: {fileID: 1552570640}
+  goldText: {fileID: 1266177471}
+  timerText: {fileID: 1530681231}
+  pausePanel: {fileID: 611323305}
+--- !u!114 &463696655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 463696649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
+  m_Actions: {fileID: -944628639613478452, guid: 9ce09269596834e42910515f972a276f, type: 3}
+  m_NotificationBehavior: 2
+  m_UIInputModule: {fileID: 0}
+  m_DeviceLostEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_DeviceRegainedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ControlsChangedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ActionEvents:
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 8c40f232-aba9-4285-8bcb-5b587d1558fa
+    m_ActionName: 'Gameplay/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 664966e8-6cc3-4d4a-ba9f-e3076b1c7583
+    m_ActionName: 'Gameplay/Attack[/Mouse/leftButton,/Mouse/position]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: aa1658cd-8072-47da-b831-6d07a65688aa
+    m_ActionName: 'Gameplay/Interact[/Keyboard/e]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 463696654}
+        m_TargetAssemblyTypeName: HudManager, Assembly-CSharp
+        m_MethodName: PauseGame
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 6b812f9c-257a-4092-bcd5-14b6b3f505fa
+    m_ActionName: 'User Interface/Pause[/Keyboard/pageDown,/Keyboard/tab]'
+  m_NeverAutoSwitchControlSchemes: 0
+  m_DefaultControlScheme: 
+  m_DefaultActionMap: User Interface
+  m_SplitScreenIndex: -1
+  m_Camera: {fileID: 0}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -820,7 +898,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &611323306
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9136,7 +9214,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2139399983}
   - component: {fileID: 2139399982}
-  - component: {fileID: 2139399984}
   - component: {fileID: 2139399985}
   - component: {fileID: 2139399986}
   m_Layer: 0
@@ -9179,23 +9256,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2139399984
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2139399981}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 74d03f3b827c9144b91aa99fc26eb192, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  healthText: {fileID: 780461322}
-  heatText: {fileID: 2096571846}
-  pointText: {fileID: 1552570640}
-  goldText: {fileID: 1266177471}
-  timerText: {fileID: 1530681231}
 --- !u!114 &2139399985
 MonoBehaviour:
   m_ObjectHideFlags: 0
