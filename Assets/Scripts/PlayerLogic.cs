@@ -17,8 +17,6 @@ public class PlayerLogic : MonoBehaviour
     public static GameObject objectInstance {get; private set;}
 
     public List<Upgrade> upgradeList = new List<Upgrade>();
-    public Upgrade tempUpgrade;
-
 
 
     void Awake()
@@ -31,8 +29,6 @@ public class PlayerLogic : MonoBehaviour
 
         if(logicInstance == null)  logicInstance = this;
         if(objectInstance == null)  objectInstance = this.gameObject;
-
-        AddUpgrade(tempUpgrade);
     }
     void Start()
     {
