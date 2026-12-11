@@ -28,12 +28,17 @@ public class PlayerLogic : MonoBehaviour
 
         AddUpgrade(tempUpgrade);
     }
+    void Start()
+    {
+        HudManager.instance.SetHealth(health, 100f);
+    }
 
     public void AddDamage(float damageAdded)
     {
         health += damageAdded;
         if(damageAdded < 0) DoHurtUpgrades();
-
+        HudManager.instance.SetHealth(health, 100f);
+        
         if(health <= 0) Debug.Log("PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL");
         if(health > statsObject.maxHealth) health = statsObject.maxHealth;
     }

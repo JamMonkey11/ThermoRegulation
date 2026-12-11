@@ -20,7 +20,7 @@
 - [X] Enemy interactions
 - [X] Enemy pathfinding (maybe they just run at player)
 - [X] Enemy attacking
-- [ ] Enemy spawning
+- [X] Enemy spawning
 - [X] Basic heat system (1-11)
 - [X] Enemy health system
 - [X] Player health system
@@ -28,27 +28,30 @@
 - [ ] Shop (?)
 - [ ] Make weapon(s)
 - [ ] Make upgrades
+- [ ] Interacterable objects
 
 * Technical
-- [ ] Pixel art import settings
-- [ ] Create control scheme
-- [ ] Level manager 
+- [X] Pixel art import settings
+- [X] Create control scheme
+- [X] Level manager
+- [ ] Level generation 
 - [ ] Audio manager
 - [ ] Upgrade system
-- [ ] Tile system
+- [X] Tile system
+- [ ] Animations
 
 * GUI
-- [ ] Visual heat indicator
-- [ ] Health indicator
-- [ ] Money/points (?) indicator
-- [ ] Play session time (?)
+- [X] Visual heat indicator
+- [X] Health indicator
+- [X] Money/points (?) indicator
+- [X] Play session time (?)
 
 * Art
 - [X] Make final decision on palette (Paradise-30)
-- [ ] Decide pixel density / resolution (try to keep everything to scale with eachother)
+- [X] Decide pixel density / resolution (try to keep everything to scale with eachother) (16x16)
 - [ ] Player design
 - [ ] Heat source
-- [ ] Environment visuals (tile map probably?)
+- [ ] Environment visuals (tile map)
 - [ ] Enemy designs
 - [ ] GUI designs
 - [ ] Projectile/attack visuals
@@ -67,3 +70,6 @@
 - [ ] Make the game
 - [ ] Publish the game :D
 - [ ] Update the game
+- [ ] Create paid DLC for the game
+- [ ] Release HD remaster
+- [ ] Layoff hundereds after commercial failure of HD remaster
