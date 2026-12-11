@@ -158,7 +158,7 @@
                 {
                     "name": "",
                     "id": "108b19b7-59a4-47dd-966f-b4fa6c904364",
-                    "path": "<Keyboard>/pageDown",
+                    "path": "<Keyboard>/escape",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -169,7 +169,7 @@
                 {
                     "name": "",
                     "id": "1550641c-8110-4c26-b1f1-f7ac5daf3c47",
-                    "path": "<Gamepad>/buttonWest",
+                    "path": "<Keyboard>/p",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

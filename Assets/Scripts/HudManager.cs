@@ -1,12 +1,15 @@
 using UnityEngine;
 using TMPro;
 using System.Drawing;
+using UnityEngine.InputSystem;
 
 public class HudManager : MonoBehaviour
 {
     public static HudManager instance {get; private set;}
 
-    public TMP_Text healthText, heatText, pointText, goldText, timerText;
+    [SerializeField] private TMP_Text healthText, heatText, pointText, goldText, timerText;
+    [SerializeField] private GameObject pausePanel;
+    private bool paused;
 
     void Awake()
     {
@@ -33,9 +36,24 @@ public class HudManager : MonoBehaviour
             timerText.SetText("{0:0.00}", seconds);
         }
     }
-
     public void SetXp(float currentXp, float targetXp)
     {
         pointText.SetText("{0}/{1}xp", currentXp, targetXp);
+    }
+    public void PauseGame(InputAction.CallbackContext context)
+    {
+        if(context.started)
+        {
+            paused = !paused;
+            if(paused)
+            {
+                pausePanel.SetActive(true);
+                Time.timeScale = 0f;
+            }else
+            {
+                pausePanel.SetActive(false);
+                Time.timeScale = 1f;
+            }
+        }
     }
 }
