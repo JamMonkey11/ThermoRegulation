@@ -38,6 +38,7 @@ public class LevelManager : MonoBehaviour
         
         if(heat >= 11)
         {
+            HudManager.instance.ShowOverheat(true);
             heatDamageTime += Time.fixedDeltaTime;
             if(heatDamageTime >= 1)
             {
@@ -47,6 +48,7 @@ public class LevelManager : MonoBehaviour
             }
         }else
         {
+            HudManager.instance.ShowOverheat(false);
             heatDamageTime = 0;
             heatDamage = 2;
         } 

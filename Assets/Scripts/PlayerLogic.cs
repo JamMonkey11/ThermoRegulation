@@ -8,6 +8,7 @@ public class PlayerLogic : MonoBehaviour
     [SerializeField] private PlayerStatsObject baseStatsObject;
     public PlayerStatsObject statsObject;
     public float health, xp, targetXp, attackTime;
+    private float regenTimer;
     [SerializeField] private float levelXpScaling;
     private int level = 1;
     public GameObject projectile;
@@ -16,8 +17,6 @@ public class PlayerLogic : MonoBehaviour
     public static GameObject objectInstance {get; private set;}
 
     public List<Upgrade> upgradeList = new List<Upgrade>();
-    public Upgrade tempUpgrade;
-
 
 
     void Awake()
@@ -30,13 +29,18 @@ public class PlayerLogic : MonoBehaviour
 
         if(logicInstance == null)  logicInstance = this;
         if(objectInstance == null)  objectInstance = this.gameObject;
-
-        AddUpgrade(tempUpgrade);
     }
     void Start()
     {
         HudManager.instance.SetHealth(health, 100f);
         HudManager.instance.SetXp(xp, 100f);
+    }
+    void Update()
+    {
+        regenTimer += Time.deltaTime;
+
+        AddDamage(Mathf.Floor(regenTimer / (1 / statsObject.healthRegen)));
+        regenTimer = regenTimer % (1 / statsObject.healthRegen);
     }
 
     public void AddDamage(float damageAdded)
@@ -50,7 +54,8 @@ public class PlayerLogic : MonoBehaviour
     }
     public void AddXp(float xpAdded)
     {
-        xp += xpAdded;
+        // Heat scaling formula is y = (2/9)x + (7/9)
+        xp += xpAdded * (LevelManager.instance.intHeat * (2f/9f) + (7f/9f) );
 
         if(xp >= targetXp) LevelUp();
 
@@ -58,7 +63,8 @@ public class PlayerLogic : MonoBehaviour
     }
     public void LevelUp()
     {
-        // level up rewards
+        UpgradeManager.instance.NewUpgrades();
+
         level++;
         targetXp = Mathf.Ceil(Mathf.Pow(level, levelXpScaling) * 100);
     }

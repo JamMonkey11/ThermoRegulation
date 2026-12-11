@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91b021fd6f0fde545a27bd9ece30cc39, type: 3}
   m_Name: AddHealthRegen
   m_EditorClassIdentifier: Assembly-CSharp::SpeedIncrease
+  upgradeName: Extra Regeneration
+  upgradeDescription: +1 Health Regen.
   statChanged: 1
   statType: 0
   amount: 1

@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 84583e7795a7b234aa81507aeec6ddee, type: 3}
   m_Name: HealthPainStrength
   m_EditorClassIdentifier: Assembly-CSharp::PainStrength
+  upgradeName: No Pain No Gain
+  upgradeDescription: Gain +1 max health every time you take damage.
   statChanged: 0
   statType: 0
   amount: 1

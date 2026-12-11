@@ -61,4 +61,8 @@ public class ProjectileLogic : MonoBehaviour
             }
         }
     }
+    public void AddDamage(float damageAdded)
+    {
+        damageDealt += damageAdded;
+    }
 }

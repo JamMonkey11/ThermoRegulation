@@ -1,8 +1,9 @@
 using UnityEngine;
 
 public class EnemyLogic : MonoBehaviour
-{
+{ //
     [SerializeField] float startingHealth, movementSpeed, attackSpeed;
+    [SerializeField] float heatMovementSpeed, heatAttackSpeed, heatDamage; 
     [SerializeField] GameObject projectile;
 
     [SerializeField] float chaseMaxDistance, chaseMinDistance, fleeDistance, attackDistance; // Chase must be greater than attack
@@ -56,8 +57,8 @@ public class EnemyLogic : MonoBehaviour
             }
         }
 
-        if(fleeingPlayer) rb.AddForce(-normalizedRelativePosition * movementSpeed);
-        if(chasingPlayer) rb.AddForce(normalizedRelativePosition * movementSpeed);
+        if(fleeingPlayer) rb.AddForce(-normalizedRelativePosition * movementSpeed - normalizedRelativePosition * (heatMovementSpeed * LevelManager.instance.intHeat));
+        if(chasingPlayer) rb.AddForce(normalizedRelativePosition * movementSpeed + normalizedRelativePosition * (heatMovementSpeed * LevelManager.instance.intHeat));
         if(attackingPlayer && nextAttack <= Time.time)
         {
             float fireDirection = Mathf.Atan2(normalizedRelativePosition.y, normalizedRelativePosition.x) * Mathf.Rad2Deg;
@@ -66,7 +67,9 @@ public class EnemyLogic : MonoBehaviour
                 projectile, transform.position, 
                 Quaternion.AngleAxis(fireDirection, Vector3.forward)
             );
-            nextAttack = Time.time + attackSpeed;
+            newProjectile.GetComponent<ProjectileLogic>().AddDamage(heatDamage * LevelManager.instance.intHeat);
+
+            nextAttack = Time.time + attackSpeed + (heatAttackSpeed * LevelManager.instance.intHeat);
         }
     }
 

@@ -12,5 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12e36570fe920474aac5759d278acd6e, type: 3}
   m_Name: SlashBack
   m_EditorClassIdentifier: Assembly-CSharp::BackProjectile
+  upgradeName: Newton's Third Law
+  upgradeDescription: Shoot a small projectile behind you every time you attack
   projectile: {fileID: 5873971993535362381, guid: e55db533ea784384f8303e3f1a89f8c0, type: 3}
   spread: 15
