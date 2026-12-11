@@ -25,6 +25,7 @@ public class PlayerController : MonoBehaviour
 
             // Handle projectile shooting in PlayerLogic
             PlayerLogic.logicInstance.ShootProjectile(Quaternion.AngleAxis(lookDirection, Vector3.forward));
+            PlayerLogic.logicInstance.DoAttackUpgrades(Quaternion.AngleAxis(lookDirection, Vector3.forward));
         }
     }
 

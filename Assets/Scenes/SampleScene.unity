@@ -533,7 +533,7 @@ MonoBehaviour:
   movementSpeed: 0
   projectile: {fileID: 5873971993535362381, guid: e55db533ea784384f8303e3f1a89f8c0, type: 3}
   upgradeList: []
-  tempUpgrade: {fileID: 11400000, guid: 57d7b8b7becf44c48bf1ec666cd11c73, type: 2}
+  tempUpgrade: {fileID: 11400000, guid: 52a9aef935ccec245aaf066433a0436d, type: 2}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0

@@ -32,6 +32,8 @@ public class PlayerLogic : MonoBehaviour
     public void AddDamage(float damageAdded)
     {
         health += damageAdded;
+        if(damageAdded < 0) DoHurtUpgrades();
+
         if(health <= 0) Debug.Log("PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL");
         if(health > statsObject.maxHealth) health = statsObject.maxHealth;
     }
@@ -44,6 +46,25 @@ public class PlayerLogic : MonoBehaviour
     public void AddUpgrade(Upgrade inputUpgrade)
     {
         upgradeList.Add(inputUpgrade);
-        statsObject = inputUpgrade.OnActivate(statsObject);
+        inputUpgrade.OnActivate();
+    }
+    public void DoAttackUpgrades(Quaternion attackDirection)
+    {
+        foreach(Upgrade thisUpgrade in upgradeList)
+        {
+            thisUpgrade.OnAttack(attackDirection);
+        }
+    }
+    public void DoHurtUpgrades()
+    {
+        foreach(Upgrade thisUpgrade in upgradeList)
+        {
+            thisUpgrade.OnHurt();
+        }
+    }
+
+    public void SetStats(PlayerStatsObject newStatsObject)
+    {
+        statsObject = newStatsObject;
     }
 }

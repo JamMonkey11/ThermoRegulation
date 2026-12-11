@@ -18,9 +18,10 @@ public class StatChange : Upgrade
     public changeType statType;
     public float amount;
 
-    public override PlayerStatsObject OnActivate(PlayerStatsObject inputObject)
+    public override void OnActivate()
     {
-        PlayerStatsObject outputObject = inputObject;
+        PlayerStatsObject outputObject = PlayerLogic.logicInstance.statsObject;
+
         ref float statRef = ref ( // Horrible ternary statement of doom
             statChanged == Stat.maxHealth ? ref outputObject.maxHealth :
             ref (statChanged == Stat.healthRegen ? ref outputObject.healthRegen :
@@ -31,11 +32,11 @@ public class StatChange : Upgrade
 
         if(statType == changeType.add)
         {
-            outputObject.healthRegen += amount;
+            statRef += amount;
         }else if(statType == changeType.multiply)
         {
             statRef *= amount;
         }
-        return outputObject;
+        PlayerLogic.logicInstance.SetStats(outputObject);
     }
 }
