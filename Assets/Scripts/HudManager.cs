@@ -8,7 +8,7 @@ public class HudManager : MonoBehaviour
     public static HudManager instance {get; private set;}
 
     [SerializeField] private TMP_Text healthText, heatText, pointText, goldText, timerText;
-    [SerializeField] private GameObject pausePanel;
+    [SerializeField] private GameObject pausePanel, overheatText;
     private bool paused;
 
     void Awake()
@@ -55,5 +55,9 @@ public class HudManager : MonoBehaviour
                 Time.timeScale = 1f;
             }
         }
+    }
+    public void ShowOverheat(bool toggle)
+    {
+        overheatText.SetActive(toggle);
     }
 }
