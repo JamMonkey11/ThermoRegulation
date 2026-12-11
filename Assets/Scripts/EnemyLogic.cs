@@ -6,6 +6,7 @@ public class EnemyLogic : MonoBehaviour
     [SerializeField] GameObject projectile;
 
     [SerializeField] float chaseMaxDistance, chaseMinDistance, fleeDistance, attackDistance; // Chase must be greater than attack
+    [SerializeField] bool attackWhileFleeing;
 
     private float currentHealth, nextAttack = 0;
     private bool chasingPlayer, fleeingPlayer, attackingPlayer;
@@ -49,7 +50,7 @@ public class EnemyLogic : MonoBehaviour
                 float playerDistance = playerSight.distance;
                 fleeingPlayer = playerDistance <= fleeDistance;
                 if(!fleeingPlayer) chasingPlayer = playerDistance <= chaseMaxDistance && playerDistance > chaseMinDistance;
-                attackingPlayer = playerDistance <= attackDistance;
+                if(!(fleeingPlayer && !attackWhileFleeing)) attackingPlayer = playerDistance <= attackDistance;
             }
         }
 

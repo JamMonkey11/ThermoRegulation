@@ -581,8 +581,8 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 100
-  m_LinearDamping: 0
+  m_Mass: 1
+  m_LinearDamping: 25
   m_AngularDamping: 0.05
   m_GravityScale: 0
   m_Material: {fileID: 0}
@@ -660,6 +660,7 @@ MonoBehaviour:
   projectile: {fileID: 5873971993535362381, guid: e55db533ea784384f8303e3f1a89f8c0, type: 3}
   upgradeList: []
   tempUpgrade: {fileID: 11400000, guid: 52a9aef935ccec245aaf066433a0436d, type: 2}
+  attackTime: 0
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
