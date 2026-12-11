@@ -17,7 +17,7 @@ public class HudManager : MonoBehaviour
 
     public void SetHealth(float currentHealth, float maxHealth)
     {
-        healthText.SetText("{0}/{1}", Mathf.Ceil(currentHealth), maxHealth);
+        healthText.SetText("<mspace=0.4em>{0}/{1}</mspace>", Mathf.Ceil(currentHealth), maxHealth);
     }
     public void SetHeat(float trueHeat, float intHeat)
     {
@@ -29,10 +29,10 @@ public class HudManager : MonoBehaviour
         int minutes = Mathf.FloorToInt(time / 60);
         if(minutes > 0)
         {
-            timerText.SetText("{0}:{1:00.00}", minutes, seconds);
+            timerText.SetText("<mspace=0.4em>{0}:{1:00.00}</mspace>", minutes, seconds);
         }else
         {
-            timerText.SetText("{0:0.00}", seconds);
+            timerText.SetText("<mspace=0.4em>{0:0.00}</mspace>", seconds);
         }
     }
     public void SetXp(float currentXp, float targetXp)
