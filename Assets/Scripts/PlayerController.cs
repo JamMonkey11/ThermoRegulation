@@ -45,6 +45,10 @@ public class PlayerController : MonoBehaviour
     }
     private void FixedUpdate()
     {
-        rb.linearVelocity = movementDirection * PlayerLogic.logicInstance.statsObject.movementSpeed;
+        // Move player in direction (evil magic number, I know)
+        rb.AddForce(movementDirection * PlayerLogic.logicInstance.statsObject.movementSpeed * 25);
+        
+        // Fix for camera reasons
+        if(movementDirection == Vector2.zero) rb.linearVelocity = Vector2.zero;
     }
 }
