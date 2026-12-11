@@ -7,8 +7,8 @@ public class EnemySpawnManager : MonoBehaviour
 
     public List<EnemySpawnerLogic> enemySpawners;
 
-    // private float timertester;
-    // public GameObject testenemy;
+    private float timertester;
+    public GameObject testenemy;
     
     public void AddSpawner(EnemySpawnerLogic spawner)
     {
@@ -21,16 +21,16 @@ public class EnemySpawnManager : MonoBehaviour
     }
     
     // Works!
-    // void Update()
-    // {
-    //     timertester += Time.deltaTime;
-    //     if(timertester >= 5)
-    //     {
-    //         timertester -= 5;
-    //         foreach (EnemySpawnerLogic spawner in enemySpawners)
-    //         {
-    //             spawner.SpawnEnemy(testenemy);
-    //         }
-    //     }
-    // }
+    void Update()
+    {
+        timertester += Time.deltaTime;
+        if(timertester >= 5)
+        {
+            timertester -= 5;
+            foreach (EnemySpawnerLogic spawner in enemySpawners)
+            {
+                spawner.SpawnEnemy(testenemy);
+            }
+        }
+    }
 }

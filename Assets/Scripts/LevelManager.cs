@@ -5,8 +5,8 @@ public class LevelManager : MonoBehaviour
     public int intHeat;
     public float heat, maxHeat, minHeat, heatIncrementTime; // Time in seconds
     public float timer;
-    public float points; // Temporary test value
     public static LevelManager instance {get; private set;}
+    private float heatDamage, heatDamageTime;
 
     // Change heat anywhere with "LevelManager.instance.UpdateHeat(#f)"
     public void AddHeat(float heatValue) 
@@ -21,11 +21,6 @@ public class LevelManager : MonoBehaviour
         HudManager.instance.SetHeat(heat, intHeat);
     }
 
-    public void AddPoints(float pointValue)
-    {
-        points += pointValue;
-    }
-
     void Awake()
     {
         if(instance == null)  instance = this;
@@ -37,5 +32,23 @@ public class LevelManager : MonoBehaviour
         
         timer += Time.deltaTime;
         HudManager.instance.SetTimer(timer);
+    }
+    void FixedUpdate()
+    {
+        
+        if(heat >= 11)
+        {
+            heatDamageTime += Time.fixedDeltaTime;
+            if(heatDamageTime >= 1)
+            {
+                heatDamageTime--;
+                PlayerLogic.logicInstance.AddDamage(-Mathf.Floor(heatDamage));            
+                heatDamage = Mathf.Pow(heatDamage, 1.25f);
+            }
+        }else
+        {
+            heatDamageTime = 0;
+            heatDamage = 2;
+        } 
     }
 }

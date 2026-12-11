@@ -33,4 +33,9 @@ public class HudManager : MonoBehaviour
             timerText.SetText("{0:0.00}", seconds);
         }
     }
+
+    public void SetXp(float currentXp, float targetXp)
+    {
+        pointText.SetText("{0}/{1}xp", currentXp, targetXp);
+    }
 }

@@ -12,6 +12,8 @@ public class EnemyLogic : MonoBehaviour
     private bool chasingPlayer, fleeingPlayer, attackingPlayer;
     Rigidbody2D rb;
 
+    public float xpValue;
+
     public void TakeDamage(float damageTaken, Vector2 knockbackForce)
     {
         currentHealth -= damageTaken;
@@ -66,5 +68,10 @@ public class EnemyLogic : MonoBehaviour
             );
             nextAttack = Time.time + attackSpeed;
         }
+    }
+
+    void OnDestroy()
+    {
+        PlayerLogic.logicInstance.AddXp(xpValue);
     }
 }

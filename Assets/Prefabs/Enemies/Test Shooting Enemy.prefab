@@ -189,3 +189,4 @@ MonoBehaviour:
   fleeDistance: 3
   attackDistance: 7.5
   attackWhileFleeing: 0
+  xpValue: 25

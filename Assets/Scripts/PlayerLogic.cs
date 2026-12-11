@@ -7,7 +7,9 @@ public class PlayerLogic : MonoBehaviour
     // Manage upgrades here 
     [SerializeField] private PlayerStatsObject baseStatsObject;
     public PlayerStatsObject statsObject;
-    public float health;
+    public float health, xp, targetXp, attackTime;
+    [SerializeField] private float levelXpScaling;
+    private int level = 1;
     public GameObject projectile;
 
     public static PlayerLogic logicInstance {get; private set;}
@@ -16,12 +18,12 @@ public class PlayerLogic : MonoBehaviour
     public List<Upgrade> upgradeList = new List<Upgrade>();
     public Upgrade tempUpgrade;
 
-    public float attackTime;
 
 
     void Awake()
     {
         attackTime = 0;
+        targetXp = 100f;
 
         statsObject = Instantiate(baseStatsObject);
         health = statsObject.maxHealth;
@@ -34,6 +36,7 @@ public class PlayerLogic : MonoBehaviour
     void Start()
     {
         HudManager.instance.SetHealth(health, 100f);
+        HudManager.instance.SetXp(xp, 100f);
     }
 
     public void AddDamage(float damageAdded)
@@ -44,6 +47,20 @@ public class PlayerLogic : MonoBehaviour
         
         if(health <= 0) Debug.Log("PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL");
         if(health > statsObject.maxHealth) health = statsObject.maxHealth;
+    }
+    public void AddXp(float xpAdded)
+    {
+        xp += xpAdded;
+
+        if(xp >= targetXp) LevelUp();
+
+        HudManager.instance.SetXp(xp, targetXp);
+    }
+    public void LevelUp()
+    {
+        // level up rewards
+        level++;
+        targetXp = Mathf.Ceil(Mathf.Pow(level, levelXpScaling) * 100);
     }
 
     public void ShootProjectile(Quaternion shootDirection)
