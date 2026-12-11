@@ -7822,6 +7822,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   enemySpawners: []
+  testenemy: {fileID: 8087372539630558315, guid: 624d1f1b03d0f0e4ea6ee737a142ba7c, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
