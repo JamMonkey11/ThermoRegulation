@@ -1,6 +1,5 @@
 using UnityEngine;
 using TMPro;
-using System.Drawing;
 using UnityEngine.InputSystem;
 
 public class HudManager : MonoBehaviour
@@ -18,7 +17,7 @@ public class HudManager : MonoBehaviour
 
     public void SetHealth(float currentHealth, float maxHealth)
     {
-        healthText.SetText("{0}/{1}", currentHealth, maxHealth);
+        healthText.SetText("{0}/{1}", Mathf.Ceil(currentHealth), maxHealth);
     }
     public void SetHeat(float trueHeat, float intHeat)
     {
@@ -38,7 +37,7 @@ public class HudManager : MonoBehaviour
     }
     public void SetXp(float currentXp, float targetXp)
     {
-        pointText.SetText("{0}/{1}xp", currentXp, targetXp);
+        pointText.SetText("{0}/{1}xp", Mathf.Floor(currentXp), targetXp);
     }
     public void PauseGame(InputAction.CallbackContext context)
     {

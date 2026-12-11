@@ -182,11 +182,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   startingHealth: 50
   movementSpeed: 100
-  attackSpeed: 1
+  attackSpeed: 1.5
+  heatMovementSpeed: 0
+  heatAttackSpeed: 0.15
+  heatDamage: 0
   projectile: {fileID: 5873971993535362381, guid: 726fdee7e73bd634fa7a6cf24aa97f37, type: 3}
   chaseMaxDistance: 10
   chaseMinDistance: 5
   fleeDistance: 3
   attackDistance: 7.5
   attackWhileFleeing: 0
-  xpValue: 25
+  xpValue: 15

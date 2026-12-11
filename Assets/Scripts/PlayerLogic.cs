@@ -58,7 +58,8 @@ public class PlayerLogic : MonoBehaviour
     }
     public void AddXp(float xpAdded)
     {
-        xp += xpAdded;
+        // Heat scaling formula is y = (2/9)x + (7/9)
+        xp += xpAdded * (LevelManager.instance.intHeat * (2f/9f) + (7f/9f) );
 
         if(xp >= targetXp) LevelUp();
 
