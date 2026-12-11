@@ -81,9 +81,9 @@
 
 * Concept
 - [ ] Finalise idea of what the heatsource is
-- [ ] Decide on methods of cooling down 
+- [ ] Decide on methods of cooling down (I think just vents)
 - [ ] Decide win condition(s) (time?, escape?) if any (I think there should be a win condition as it is a roguelike, escaping makes sense if we have a series of rooms rather than one open space with a time goal (will end up as a vampire survivors clone)) - Nick
-- [ ] Decide what rewards are (Currency or exp, one could be for permanent upgrades, another could be for stuff to help you within the run)
+- [X] Decide what rewards are (Money and XP)
 - [ ] Decide how rewards are determined (heat based?)
 - [ ] Decide how many "rounds" there will be
 - [X] Decide how levels will be implemented (Randomly assorted rooms)
@@ -98,3 +98,4 @@
 - [ ] Layoff hundereds after commercial failure of HD remaster
 - [ ] Declare bankruptcy
 - [ ] Have IP purchased by AAA company
+- [ ] Sell mediocre reboot
