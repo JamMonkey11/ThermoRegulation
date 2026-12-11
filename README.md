@@ -36,9 +36,9 @@
 - [X] Level manager
 - [ ] Level generation 
 - [ ] Audio manager
-- [ ] Upgrade system
+- [X] Upgrade system
 - [X] Tile system
-- [ ] Animations
+- [ ] Animation system
 
 * GUI
 - [X] Visual heat indicator
@@ -63,7 +63,7 @@
 - [ ] Decide what rewards are (Currency or exp, one could be for permanent upgrades, another could be for stuff to help you within the run)
 - [ ] Decide how rewards are determined (heat based?)
 - [ ] Decide how many "rounds" there will be
-- [ ] Decide how levels will be implemented (e.g. multiple levels, randomly generated levels) (I think random generation has the most potential for replayability if we are able to implement it well (better than gmtk 2023))
+- [X] Decide how levels will be implemented (Randomly assorted rooms)
 
 * Make the game
 - [X] Start the game
@@ -73,3 +73,4 @@
 - [ ] Create paid DLC for the game
 - [ ] Release HD remaster
 - [ ] Layoff hundereds after commercial failure of HD remaster
+- [ ] Declare bankruptcy
