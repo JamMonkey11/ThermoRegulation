@@ -80,7 +80,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1879780843
-  m_SortingLayer: 2
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
@@ -111,9 +111,10 @@ MonoBehaviour:
   pierce: -1
   damageDealt: 10
   movementSpeed: 0
-  lifeSpan: 0.25
+  lifeSpan: 0.1
   startingOffset: 1
   knockbackStrength: 250
+  attackCooldown: 0.25
 --- !u!61 &489104910815296012
 BoxCollider2D:
   m_ObjectHideFlags: 0

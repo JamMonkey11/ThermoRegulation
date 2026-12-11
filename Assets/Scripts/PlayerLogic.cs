@@ -16,9 +16,13 @@ public class PlayerLogic : MonoBehaviour
     public List<Upgrade> upgradeList = new List<Upgrade>();
     public Upgrade tempUpgrade;
 
+    public float attackTime;
+
 
     void Awake()
     {
+        attackTime = 0;
+
         statsObject = Instantiate(baseStatsObject);
         health = statsObject.maxHealth;
 
@@ -44,6 +48,7 @@ public class PlayerLogic : MonoBehaviour
 
     public void ShootProjectile(Quaternion shootDirection)
     {
+        attackTime = Time.time + projectile.GetComponent<ProjectileLogic>().attackCooldown /statsObject.attackSpeed;
         GameObject newProjectile = Instantiate(projectile, transform.position, shootDirection);
     }
 

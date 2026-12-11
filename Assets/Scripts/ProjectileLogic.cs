@@ -6,6 +6,7 @@ public class ProjectileLogic : MonoBehaviour
     [SerializeField] bool persistOnNoPierce; // Should the projectile be destroyed or stay there as visual only 
     [SerializeField] private int pierce; // Pierce is how many targets can be hit before disappearing, -1 for infinite
     [SerializeField] private float damageDealt, movementSpeed, lifeSpan, startingOffset, knockbackStrength; // LifeSpan in seconds
+    public float attackCooldown;
 
     private int targetsHit;
 
