@@ -58,7 +58,8 @@ public class PlayerLogic : MonoBehaviour
     }
     public void LevelUp()
     {
-        // level up rewards
+        UpgradeManager.instance.NewUpgrades();
+
         level++;
         targetXp = Mathf.Ceil(Mathf.Pow(level, levelXpScaling) * 100);
     }

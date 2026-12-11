@@ -10,7 +10,7 @@ public class HudManager : MonoBehaviour
 
     void Awake()
     {
-        if(instance == null)  instance = this;
+        if(instance == null) instance = this;
     }
 
     public void SetHealth(float currentHealth, float maxHealth)
