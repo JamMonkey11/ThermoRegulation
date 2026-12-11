@@ -8,6 +8,7 @@ public class PlayerLogic : MonoBehaviour
     [SerializeField] private PlayerStatsObject baseStatsObject;
     public PlayerStatsObject statsObject;
     public float health, xp, targetXp, attackTime;
+    private float regenTimer;
     [SerializeField] private float levelXpScaling;
     private int level = 1;
     public GameObject projectile;
@@ -37,6 +38,13 @@ public class PlayerLogic : MonoBehaviour
     {
         HudManager.instance.SetHealth(health, 100f);
         HudManager.instance.SetXp(xp, 100f);
+    }
+    void Update()
+    {
+        regenTimer += Time.deltaTime;
+
+        AddDamage(Mathf.Floor(regenTimer / (1 / statsObject.healthRegen)));
+        regenTimer = regenTimer % (1 / statsObject.healthRegen);
     }
 
     public void AddDamage(float damageAdded)
