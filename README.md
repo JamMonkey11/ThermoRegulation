@@ -14,6 +14,29 @@
   * Escaping from within a machine with different escape methods
   * Robotic or Steampunk?
 
+* Enemies
+  * Dagger enemy | quick, small, low hp, low damage, very close range, low reward
+  * Small shooter | slow, medium, low hp, medium damage, long range, low reward, runs away and doesnt attack when running
+  * Melee tank | slow, large, high hp, high damage, close range, high reward, does a big, slow attack that can be baited
+  * Gold reward enemy | fast, small, low hp, can't attack, high reward, rare enemy that can't attack but gives a high reward
+  * Sniper | very slow, medium, medium hp, high damage, long range, medium reward, sits at a far and flees when close, can't attack while moving
+  * Beyblade | medium speed, medium, medium hp, medium damage, close range, medium reward, runs at player doing an AOE "slash" in a circle around it
+
+* Upgrades
+  * General stat boosts for all major stats
+  * Gain 1 (temp value) max hp when getting hurt
+  * Shoot extra projectile behind the player when they shoot
+  * Do AOE around the player when they are hurt
+  * Shoot a second projectile of the player's weapon when hurt
+  * Unclogging vent heals player
+
+* Weapons
+  * Sword
+  * "Gun"
+  * Hammer | Large, slow AOE, heavy damage
+  * Spear | Long melee, high precision
+  * Plasma ball | Slow projectile with unlimited pierce
+
 
 # TODO:
 * Gameplay Features
@@ -74,3 +97,4 @@
 - [ ] Release HD remaster
 - [ ] Layoff hundereds after commercial failure of HD remaster
 - [ ] Declare bankruptcy
+- [ ] Have IP purchased by AAA company
