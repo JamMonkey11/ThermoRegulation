@@ -654,9 +654,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1ad14bb71aa09248a2f1ed6aee0618b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  baseStatsObject: {fileID: 11400000, guid: 094695dc1d6023f42bfa1d0f190e8377, type: 2}
+  statsObject: {fileID: 0}
   health: 100
-  movementSpeed: {x: 7.5, y: 7.5}
+  movementSpeed: 0.75
   projectile: {fileID: 5873971993535362381, guid: e55db533ea784384f8303e3f1a89f8c0, type: 3}
+  upgradeList: []
+  tempUpgrade: {fileID: 11400000, guid: 52a9aef935ccec245aaf066433a0436d, type: 2}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
