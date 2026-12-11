@@ -5,7 +5,7 @@ public class EnemySpawnManager : MonoBehaviour
 {
     public static EnemySpawnManager instance {get; private set;}
 
-    private List<EnemySpawnerLogic> enemySpawners;
+    public List<EnemySpawnerLogic> enemySpawners;
 
     // private float timertester;
     // public GameObject testenemy;
@@ -17,7 +17,7 @@ public class EnemySpawnManager : MonoBehaviour
 
     void Awake()
     {
-        if(instance == null)  instance = this;
+        instance = this;
     }
     
     // Works!

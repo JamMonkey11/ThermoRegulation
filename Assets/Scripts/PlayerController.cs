@@ -45,6 +45,6 @@ public class PlayerController : MonoBehaviour
     }
     private void FixedUpdate()
     {
-        rb.linearVelocity = movementDirection * PlayerLogic.logicInstance.movementSpeed;
+        rb.linearVelocity = movementDirection * PlayerLogic.logicInstance.statsObject.movementSpeed;
     }
 }

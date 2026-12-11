@@ -7,7 +7,7 @@ public class PlayerLogic : MonoBehaviour
     // Manage upgrades here 
     [SerializeField] private PlayerStatsObject baseStatsObject;
     public PlayerStatsObject statsObject;
-    public float health, movementSpeed;
+    public float health;
     public GameObject projectile;
 
     public static PlayerLogic logicInstance {get; private set;}
@@ -21,7 +21,6 @@ public class PlayerLogic : MonoBehaviour
     {
         statsObject = Instantiate(baseStatsObject);
         health = statsObject.maxHealth;
-        movementSpeed = statsObject.movementSpeed;
 
         if(logicInstance == null)  logicInstance = this;
         if(objectInstance == null)  objectInstance = this.gameObject;
@@ -37,7 +36,7 @@ public class PlayerLogic : MonoBehaviour
     {
         health += damageAdded;
         if(damageAdded < 0) DoHurtUpgrades();
-        HudManager.instance.SetHealth(health, 100f);
+        HudManager.instance.SetHealth(health, statsObject.maxHealth);
         
         if(health <= 0) Debug.Log("PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL");
         if(health > statsObject.maxHealth) health = statsObject.maxHealth;
