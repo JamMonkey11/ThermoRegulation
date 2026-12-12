@@ -65,6 +65,11 @@ public class PlayerController : MonoBehaviour
 
         if(instance == null)  instance = this;
     }
+    private void Start()
+    {
+        // Incredible coding
+        weaponVisual.GetComponent<SpriteRenderer>().sprite = PlayerLogic.logicInstance.projectile.GetComponent<ProjectileLogic>().weaponSprite;
+    }
     private void FixedUpdate()
     {
         // Move player in direction (evil magic number, I know)

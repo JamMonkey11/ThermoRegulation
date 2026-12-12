@@ -180,7 +180,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b61044240cc670a4e9c306798b0848e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  startingHealth: 200
+  startingHealth: 150
   movementSpeed: 75
   attackSpeed: 3
   heatMovementSpeed: 1

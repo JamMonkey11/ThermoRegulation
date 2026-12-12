@@ -1,8 +1,11 @@
-using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class ProjectileLogic : MonoBehaviour
 { 
+    public string weaponName, weaponDescription;
+    public float weaponCost;
+    public Sprite weaponSprite;
+
     [SerializeField] bool friendly; // Friendly projectiles hurt enemies not player, unfriendly projectiles do the opposite
     [SerializeField] bool persistOnNoPierce; // Should the projectile be destroyed or stay there as visual only 
     [SerializeField] private int pierce; // Pierce is how many targets can be hit before disappearing, -1 for infinite
@@ -25,8 +28,6 @@ public class ProjectileLogic : MonoBehaviour
     {
         GameObject otherObject = other.gameObject;
 
-        if(otherObject.tag == "Environment") pierce = 0;
-
         if(friendly)
         {
             if(otherObject.tag == "Enemy")
@@ -48,6 +49,7 @@ public class ProjectileLogic : MonoBehaviour
             }
         }
         
+        if(otherObject.tag == "Environment" && pierce > 0) pierce = 0;
         if(pierce == 0)
         {
             if(!persistOnNoPierce)
