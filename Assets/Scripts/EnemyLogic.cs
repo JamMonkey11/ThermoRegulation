@@ -11,9 +11,12 @@ public class EnemyLogic : MonoBehaviour
 
     private float currentHealth, nextAttack = 0;
     private bool chasingPlayer, fleeingPlayer, attackingPlayer;
-    Rigidbody2D rb;
 
-    public float xpValue;
+    Rigidbody2D rb;
+    private SpriteRenderer spriteRenderer;
+
+
+    public float xpValue, goldValue;
 
     public void TakeDamage(float damageTaken, Vector2 knockbackForce)
     {
@@ -31,6 +34,7 @@ public class EnemyLogic : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         currentHealth = startingHealth;
+        spriteRenderer = this.GetComponent<SpriteRenderer>();
     }
 
     void FixedUpdate()
@@ -71,10 +75,20 @@ public class EnemyLogic : MonoBehaviour
 
             nextAttack = Time.time + attackSpeed + (heatAttackSpeed * LevelManager.instance.intHeat);
         }
+
+        if(rb.linearVelocity.x < 0)
+        {
+            spriteRenderer.flipX = true;
+        }
+        else if(rb.linearVelocity.x > 0)
+        {
+            spriteRenderer.flipX = false;
+        }
     }
 
     void OnDestroy()
     {
         PlayerLogic.logicInstance.AddXp(xpValue);
+        PlayerLogic.logicInstance.AddGold(goldValue);
     }
 }

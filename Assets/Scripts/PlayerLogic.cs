@@ -7,7 +7,7 @@ public class PlayerLogic : MonoBehaviour
     // Manage upgrades here 
     [SerializeField] private PlayerStatsObject baseStatsObject;
     public PlayerStatsObject statsObject;
-    public float health, xp, targetXp, attackTime;
+    public float health, xp, targetXp, currentGold, attackTime;
     private float regenTimer;
     [SerializeField] private float levelXpScaling;
     private int level = 1;
@@ -37,6 +37,7 @@ public class PlayerLogic : MonoBehaviour
     {
         HudManager.instance.SetHealth(health, 100f);
         HudManager.instance.SetXp(xp, 100f);
+        HudManager.instance.SetGold(currentGold);
     }
     void Update()
     {
@@ -106,11 +107,13 @@ public class PlayerLogic : MonoBehaviour
     public void AddDamage(float damageAdded)
     {
         health += damageAdded;
-        if(damageAdded < 0) DoHurtUpgrades();
-        HudManager.instance.SetHealth(health, statsObject.maxHealth);
         
+        if(damageAdded < 0) DoHurtUpgrades();        
         if(health <= 0) Debug.Log("PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL");
+        
         if(health > statsObject.maxHealth) health = statsObject.maxHealth;
+        HudManager.instance.SetHealth(health, statsObject.maxHealth);
+
     }
     public void AddXp(float xpAdded)
     {
@@ -120,6 +123,11 @@ public class PlayerLogic : MonoBehaviour
         if(xp >= targetXp) LevelUp();
 
         HudManager.instance.SetXp(xp, targetXp);
+    }
+    public void AddGold(float goldAdded)
+    {
+        currentGold += goldAdded;
+        HudManager.instance.SetGold(currentGold);
     }
     public void LevelUp()
     {

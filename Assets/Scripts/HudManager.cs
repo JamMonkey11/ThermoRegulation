@@ -39,6 +39,10 @@ public class HudManager : MonoBehaviour
     {
         pointText.SetText("{0}/{1}xp", Mathf.Floor(currentXp), targetXp);
     }
+    public void SetGold(float currentGold)
+    {
+        goldText.SetText("{0}g", currentGold);
+    }
     public void PauseGame(InputAction.CallbackContext context)
     {
         if(context.started)
