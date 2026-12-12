@@ -44,13 +44,14 @@
 - [X] Enemy pathfinding (maybe they just run at player)
 - [X] Enemy attacking
 - [X] Enemy spawning
+- [ ] Finalised enemy spawning
 - [X] Basic heat system (1-11)
 - [X] Enemy health system
 - [X] Player health system
-- [ ] Create levels
-- [ ] Shop (?)
-- [ ] Make weapon(s)
-- [ ] Make upgrades
+- [ ] Create level
+- [ ] Shop
+- [X] Make weapon(s)
+- [X] Make upgrades
 - [X] Interacterable objects
 
 * Technical
