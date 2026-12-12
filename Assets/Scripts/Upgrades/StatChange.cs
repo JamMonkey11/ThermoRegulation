@@ -10,7 +10,8 @@ public class StatChange : Upgrade
         healthRegen,
         attackSpeed,
         movementSpeed,
-        pointModifier
+        pointModifier,
+        interactSpeed
     }
     public enum changeType {add, multiply}
     
@@ -27,7 +28,8 @@ public class StatChange : Upgrade
             ref (statChanged == Stat.healthRegen ? ref outputObject.healthRegen :
             ref (statChanged == Stat.attackSpeed ? ref outputObject.attackSpeed :
             ref (statChanged == Stat.movementSpeed ? ref outputObject.movementSpeed :
-            ref outputObject.pointModifier)))
+            ref (statChanged == Stat.interactSpeed ? ref outputObject.interactSpeed :
+            ref outputObject.pointModifier))))
         );
 
         if(statType == changeType.add)

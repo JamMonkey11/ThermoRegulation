@@ -7,7 +7,9 @@ public class PlayerController : MonoBehaviour
     private Vector2 movementDirection;
     private Vector3 mouseScreenPosition, mouseWorldPosition;
 
-    private bool interactKeyHeld;
+    public bool interactKeyHeld;
+
+    public static PlayerController instance {get; private set;}
 
     // Input events get called when a action is started, changed or ended
     public void OnMove(InputAction.CallbackContext context)
@@ -42,6 +44,8 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+
+        if(instance == null)  instance = this;
     }
     private void FixedUpdate()
     {

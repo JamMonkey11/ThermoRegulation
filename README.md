@@ -89,6 +89,7 @@
 - [X] Decide how levels will be implemented (Randomly assorted rooms)
 
 * Make the game
+- [X] Enter the jam
 - [X] Start the game
 - [ ] Make the game
 - [ ] Publish the game :D

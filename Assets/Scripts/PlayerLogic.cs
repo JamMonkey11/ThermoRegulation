@@ -17,6 +17,10 @@ public class PlayerLogic : MonoBehaviour
     public static GameObject objectInstance {get; private set;}
 
     public List<Upgrade> upgradeList = new List<Upgrade>();
+    
+    private GameObject interactingObject;
+    private InteractableObject interactScript;
+    public float interactionTime;
 
 
     void Awake()
@@ -41,6 +45,54 @@ public class PlayerLogic : MonoBehaviour
 
         AddDamage(Mathf.Floor(regenTimer / (1 / statsObject.healthRegen)));
         regenTimer = regenTimer % (1 / statsObject.healthRegen);
+
+        if(interactingObject != null && PlayerController.instance.interactKeyHeld)
+        {
+            interactionTime += Time.deltaTime * statsObject.interactSpeed;
+            HudManager.instance.ShowInteract(
+                true,
+                interactScript.interactText, 
+                interactScript.interactTime - interactionTime, 
+                interactScript.interactTime
+            );
+
+            if(interactionTime >= interactScript.interactTime) interactScript.CompleteInteraction();
+        }else
+        {
+            interactionTime = 0f;
+        }
+    }
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if(other.CompareTag("Interactable"))
+        {
+            interactingObject = other.gameObject;
+            interactScript = interactingObject.GetComponent<InteractableObject>();
+            interactionTime = 0f;
+
+            HudManager.instance.ShowInteract(
+                true,
+                interactScript.interactText, 
+                interactScript.interactTime - interactionTime, 
+                interactScript.interactTime
+            );
+        }
+    }
+    void OnTriggerExit2D(Collider2D other)
+    {
+        if(other.gameObject == interactingObject)
+        {
+            interactingObject = null;
+            interactionTime = 0f;
+
+            HudManager.instance.ShowInteract(
+                false, 
+                "", 
+                0f, 
+                0f
+            );
+        }
     }
 
     public void AddDamage(float damageAdded)
