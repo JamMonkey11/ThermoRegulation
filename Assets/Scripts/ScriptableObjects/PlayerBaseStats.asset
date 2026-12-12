@@ -17,4 +17,4 @@ MonoBehaviour:
   attackSpeed: 1
   movementSpeed: 5
   pointModifier: 1
-  interactSpeed: 5
+  interactSpeed: 1

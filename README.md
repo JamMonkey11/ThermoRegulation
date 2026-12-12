@@ -51,7 +51,7 @@
 - [ ] Shop (?)
 - [ ] Make weapon(s)
 - [ ] Make upgrades
-- [ ] Interacterable objects
+- [X] Interacterable objects
 
 * Technical
 - [X] Pixel art import settings
@@ -61,7 +61,7 @@
 - [ ] Audio manager
 - [X] Upgrade system
 - [X] Tile system
-- [ ] Animation system
+- [X] Animation system
 
 * GUI
 - [X] Visual heat indicator
@@ -72,23 +72,24 @@
 * Art
 - [X] Make final decision on palette (Paradise-30)
 - [X] Decide pixel density / resolution (try to keep everything to scale with eachother) (16x16)
-- [ ] Player design
-- [ ] Heat source
-- [ ] Environment visuals (tile map)
+- [X] Player design
+- [X] Heat source
+- [X] Environment visuals (tile map)
 - [ ] Enemy designs
 - [ ] GUI designs
 - [ ] Projectile/attack visuals
 
 * Concept
-- [ ] Finalise idea of what the heatsource is
-- [ ] Decide on methods of cooling down (I think just vents)
+- [X] Finalise idea of what the heatsource is
+- [X] Decide on methods of cooling down (I think just vents)
 - [ ] Decide win condition(s) (time?, escape?) if any (I think there should be a win condition as it is a roguelike, escaping makes sense if we have a series of rooms rather than one open space with a time goal (will end up as a vampire survivors clone)) - Nick
 - [X] Decide what rewards are (Money and XP)
-- [ ] Decide how rewards are determined (heat based?)
+- [X] Decide how rewards are determined (heat based?)
 - [ ] Decide how many "rounds" there will be
 - [X] Decide how levels will be implemented (Randomly assorted rooms)
 
 * Make the game
+- [X] Discover the jam
 - [X] Enter the jam
 - [X] Start the game
 - [ ] Make the game

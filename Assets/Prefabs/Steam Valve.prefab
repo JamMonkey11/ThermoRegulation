@@ -12,9 +12,10 @@ GameObject:
   - component: {fileID: 3292602360315649332}
   - component: {fileID: 1998115230862745628}
   - component: {fileID: -95239142208134700}
+  - component: {fileID: 4873015872472218396}
   m_Layer: 0
   m_Name: Steam Valve
-  m_TagString: Untagged
+  m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -30,7 +31,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -83,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: 1
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_Sprite: {fileID: -8792686192643776456, guid: 3383b243142f48b4b8f56a63b7de83d7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -143,4 +144,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   interactTime: 5
-  interactionText: Release steam valve (-2 heat)
+  interactText: Release Steam
+--- !u!114 &4873015872472218396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3987777604406125503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ce904864bf1364eb79e8c471a968b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ValveLogic
+  interactionLogic: {fileID: -95239142208134700}
+  heatRemoved: -2

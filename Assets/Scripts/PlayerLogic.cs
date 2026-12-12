@@ -22,7 +22,6 @@ public class PlayerLogic : MonoBehaviour
     private InteractableObject interactScript;
     public float interactionTime;
 
-
     void Awake()
     {
         attackTime = 0;
@@ -60,6 +59,15 @@ public class PlayerLogic : MonoBehaviour
         }else
         {
             interactionTime = 0f;
+            if(interactingObject != null)
+            {
+                HudManager.instance.ShowInteract(
+                    true,
+                    interactScript.interactText, 
+                    interactScript.interactTime - interactionTime, 
+                    interactScript.interactTime
+                );
+            }
         }
     }
 
@@ -123,7 +131,7 @@ public class PlayerLogic : MonoBehaviour
 
     public void ShootProjectile(Quaternion shootDirection)
     {
-        attackTime = Time.time + projectile.GetComponent<ProjectileLogic>().attackCooldown /statsObject.attackSpeed;
+        attackTime = Time.time + projectile.GetComponent<ProjectileLogic>().attackCooldown / statsObject.attackSpeed;
         GameObject newProjectile = Instantiate(projectile, transform.position, shootDirection);
     }
 

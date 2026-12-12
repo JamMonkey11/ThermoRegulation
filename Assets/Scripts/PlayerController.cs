@@ -9,6 +9,10 @@ public class PlayerController : MonoBehaviour
 
     public bool interactKeyHeld;
 
+    public GameObject weaponVisual;
+    private SpriteRenderer spriteRenderer;
+    [SerializeField] private Animator animator;
+
     public static PlayerController instance {get; private set;}
 
     // Input events get called when a action is started, changed or ended
@@ -16,6 +20,9 @@ public class PlayerController : MonoBehaviour
     {
         // Set movement direction to the input vector2
         movementDirection = context.ReadValue<Vector2>();
+
+        animator.SetBool("isRunning", movementDirection != Vector2.zero);
+        animator.SetFloat("runSpeed", PlayerLogic.logicInstance.statsObject.movementSpeed);
     }
 
     public void OnAttack(InputAction.CallbackContext context)
@@ -26,11 +33,21 @@ public class PlayerController : MonoBehaviour
             mouseWorldPosition = Camera.main.ScreenToWorldPoint(mouseScreenPosition); // Value in world coordinates
             Vector3 mouseRelativePosition = mouseWorldPosition - transform.position;
             float lookDirection = Mathf.Atan2(mouseRelativePosition.y, mouseRelativePosition.x) * Mathf.Rad2Deg;
-
             // Handle projectile shooting in PlayerLogic
             PlayerLogic.logicInstance.ShootProjectile(Quaternion.AngleAxis(lookDirection, Vector3.forward));
             PlayerLogic.logicInstance.DoAttackUpgrades(Quaternion.AngleAxis(lookDirection, Vector3.forward));
         }
+    }
+
+    public void OnLook(InputAction.CallbackContext context)
+    {
+        mouseScreenPosition = context.ReadValue<Vector2>(); // Value in pixels
+        mouseWorldPosition = Camera.main.ScreenToWorldPoint(mouseScreenPosition); // Value in world coordinates
+        Vector3 mouseRelativePosition = mouseWorldPosition - transform.position;
+        float lookDirection = Mathf.Atan2(mouseRelativePosition.y, mouseRelativePosition.x) * Mathf.Rad2Deg;
+
+        weaponVisual.transform.rotation = Quaternion.AngleAxis(lookDirection, Vector3.forward);
+        weaponVisual.transform.position = transform.position + weaponVisual.transform.right * 0.75f;
     }
 
     public void OnInteract(InputAction.CallbackContext context)
@@ -44,6 +61,7 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = this.GetComponent<SpriteRenderer>();
 
         if(instance == null)  instance = this;
     }
@@ -54,5 +72,14 @@ public class PlayerController : MonoBehaviour
         
         // Fix for camera reasons
         if(movementDirection == Vector2.zero) rb.linearVelocity = Vector2.zero;
+
+        if(rb.linearVelocity.x < 0)
+        {
+            spriteRenderer.flipX = true;
+        }
+        else if(rb.linearVelocity.x > 0)
+        {
+            spriteRenderer.flipX = false;
+        }
     }
 }

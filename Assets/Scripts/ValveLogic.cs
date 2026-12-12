@@ -16,8 +16,6 @@ public class ValveLogic : MonoBehaviour
     private void releaseHeat()
     {
         LevelManager.instance.AddHeat(heatRemoved);
-        Destroy(this.gameObject.GetComponent<Collider2D>());
-        Destroy(this.gameObject.GetComponent<InteractableObject>());
-        Destroy(this);
+        Destroy(gameObject);
     }
 }
