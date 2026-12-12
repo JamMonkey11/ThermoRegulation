@@ -82,7 +82,7 @@
 * Concept
 - [X] Finalise idea of what the heatsource is
 - [X] Decide on methods of cooling down (I think just vents)
-- [ ] Decide win condition(s) (time?, escape?) if any (I think there should be a win condition as it is a roguelike, escaping makes sense if we have a series of rooms rather than one open space with a time goal (will end up as a vampire survivors clone)) - Nick
+- [X] Decide win condition(s) (time?, escape?) if any (I think there should be a win condition as it is a roguelike, escaping makes sense if we have a series of rooms rather than one open space with a time goal (will end up as a vampire survivors clone)) - Nick
 - [X] Decide what rewards are (Money and XP)
 - [X] Decide how rewards are determined (heat based?)
 - [ ] Decide how many "rounds" there will be

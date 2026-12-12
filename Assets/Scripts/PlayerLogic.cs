@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class PlayerLogic : MonoBehaviour
 {
-    // Manage upgrades here 
+    public int stage = 0;
     [SerializeField] private PlayerStatsObject baseStatsObject;
     public PlayerStatsObject statsObject;
     public float health, xp, targetXp, currentGold, attackTime;
@@ -30,7 +30,14 @@ public class PlayerLogic : MonoBehaviour
         statsObject = Instantiate(baseStatsObject);
         health = statsObject.maxHealth;
 
-        if(logicInstance == null)  logicInstance = this;
+        if(logicInstance == null)  
+        {
+            logicInstance = this;
+            DontDestroyOnLoad(gameObject);
+        }else
+        {
+            Destroy(gameObject);
+        }
         if(objectInstance == null)  objectInstance = this.gameObject;
     }
     void Start()
