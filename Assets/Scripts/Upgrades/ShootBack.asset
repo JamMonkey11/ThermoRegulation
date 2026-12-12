@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BackProjectile
   upgradeName: Newton's Third Law
   upgradeDescription: Shoot a small projectile behind you every time you attack
-  projectile: {fileID: 5873971993535362381, guid: e55db533ea784384f8303e3f1a89f8c0, type: 3}
-  spread: 15
+  projectile: {fileID: 5873971993535362381, guid: 64ffae6ffb2ec3e4f9b4608bb7843257, type: 3}
+  spread: 30

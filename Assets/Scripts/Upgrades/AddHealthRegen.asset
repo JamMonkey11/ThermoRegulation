@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: AddHealthRegen
   m_EditorClassIdentifier: Assembly-CSharp::SpeedIncrease
   upgradeName: Extra Regeneration
-  upgradeDescription: +1 Health Regen.
+  upgradeDescription: Increase health regen.
   statChanged: 1
   statType: 0
-  amount: 1
+  amount: 0.5
