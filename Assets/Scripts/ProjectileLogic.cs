@@ -21,16 +21,11 @@ public class ProjectileLogic : MonoBehaviour
     {
         transform.position += transform.right * movementSpeed * Time.fixedDeltaTime;
     }
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        Debug.Log("AHSDH<Dhf,m ");
-    }
     private void OnTriggerEnter2D(Collider2D other)
     {
         GameObject otherObject = other.gameObject;
 
         if(otherObject.tag == "Environment") pierce = 0;
-        Debug.Log(otherObject.tag);
 
         if(friendly)
         {
