@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: BackSlash
   m_EditorClassIdentifier: Assembly-CSharp::BackProjectile
   upgradeName: Slashing Protection
-  upgradeDescription: Slashes behind you every time you attack.
-  projectile: {fileID: 5873971993535362381, guid: e55db533ea784384f8303e3f1a89f8c0, type: 3}
+  upgradeDescription: Does a weak slash behind you every time you attack.
+  projectile: {fileID: 5873971993535362381, guid: 6b144914e61af0049a48e0619bc9bfc5, type: 3}
   spread: 0
