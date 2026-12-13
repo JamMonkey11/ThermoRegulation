@@ -186,7 +186,7 @@ MonoBehaviour:
   heatMovementSpeed: 1
   heatAttackSpeed: 0
   heatDamage: 2
-  projectile: {fileID: 5873971993535362381, guid: f90c7d1968183bb43bf1998bd060914c, type: 3}
+  projectile: {fileID: 1259025527109647162, guid: 6e0c68698c10d3e4c8a0cf8949b18c47, type: 3}
   chaseMaxDistance: 10
   chaseMinDistance: 3
   fleeDistance: 0
