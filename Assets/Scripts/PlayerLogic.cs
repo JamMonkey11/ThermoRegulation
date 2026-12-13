@@ -127,7 +127,7 @@ public class PlayerLogic : MonoBehaviour
         health += damageAdded;
         
         if(damageAdded < 0) DoHurtUpgrades();        
-        if(health <= 0) Debug.Log("PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL");
+        if(health <= 0) Kill(); // PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL PLAYER IS DEAD PLAYER IS KILL
         
         if(health > statsObject.maxHealth) health = statsObject.maxHealth;
         HudManager.instance.SetHealth(health, statsObject.maxHealth);
@@ -190,5 +190,11 @@ public class PlayerLogic : MonoBehaviour
     {
         projectile = newWeapon;
         PlayerController.instance.UpdateWeaponVisuals();
+    }
+
+    public void Kill()
+    {
+        ManageScenes.instance.loadScene("Death");
+        Destroy(gameObject);
     }
 }
