@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: wall-tiles-2_0 1
+  m_Name: TEST_Player_0
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 276142681, guid: a55e2595afd845c4683decdd8490ec6e, type: 3}
+  m_Sprite: {fileID: -8792686192643776456, guid: 48c1f5137464ef0499a5174b329e225d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
@@ -31,6 +31,6 @@ MonoBehaviour:
     e31: 0
     e32: 0
     e33: 1
-  m_InstancedGameObject: {fileID: 0}
+  m_InstancedGameObject: {fileID: 3987777604406125503, guid: 8845f7b7e391302468011cbab34a0727, type: 3}
   m_Flags: 1
-  m_ColliderType: 1
+  m_ColliderType: 0

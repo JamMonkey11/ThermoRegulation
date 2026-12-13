@@ -31,6 +31,6 @@ MonoBehaviour:
     e31: 0
     e32: 0
     e33: 1
-  m_InstancedGameObject: {fileID: 3987777604406125503, guid: 8845f7b7e391302468011cbab34a0727, type: 3}
+  m_InstancedGameObject: {fileID: 4917493474792288053, guid: 641f9de39b7aae24daf81f3eb2e177e5, type: 3}
   m_Flags: 1
   m_ColliderType: 0
