@@ -661,8 +661,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc9ca05a21008264690b6d10caaeb9a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  smoothStrength: 150
-  lookAheadSize: 2
+  smoothStrength: 0.2
+  lookAheadSize: 1
 --- !u!1001 &550964207
 PrefabInstance:
   m_ObjectHideFlags: 0

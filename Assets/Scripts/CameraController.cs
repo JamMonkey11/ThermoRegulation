@@ -32,7 +32,7 @@ public class CameraController : MonoBehaviour
             transform.position, 
             cameraPosition,
             ref velocity, 
-            smoothStrength * Time.deltaTime
+            smoothStrength
         );
     }
 }
