@@ -114,7 +114,7 @@ MonoBehaviour:
   friendly: 0
   persistOnNoPierce: 0
   pierce: 1
-  damageDealt: 7.5
+  damageDealt: 4
   movementSpeed: 12
   lifeSpan: 4
   startingOffset: 0.5

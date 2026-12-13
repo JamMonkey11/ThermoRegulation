@@ -45,17 +45,17 @@ public class EnemySpawnManager : MonoBehaviour
         if(timer >= 0)
         {
             float enemyValue = Random.Range(0, 11);
-            if(enemyValue == 11)
+            if(enemyValue == 10)
             {
-                timer -= 10f;
+                timer -= 12f;
                 Spawn(veryRareEnemies[Random.Range(0, veryRareEnemies.Count)]);                
             }else if(enemyValue >= 8)
             {
-                timer -= 4f;
+                timer -= 5f;
                 Spawn(rareEnemies[Random.Range(0, rareEnemies.Count)]);
             }else
             {
-                timer -= 1f;
+                timer -= 2f;
                 Spawn(commonEnemies[Random.Range(0, commonEnemies.Count)]);
             }
         }
