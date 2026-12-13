@@ -6,7 +6,7 @@ public class HudManager : MonoBehaviour
 {
     public static HudManager instance {get; private set;}
 
-    [SerializeField] private TMP_Text healthText, heatText, pointText, goldText, timerText, interactTimerText;
+    [SerializeField] private TMP_Text healthText, heatText, pointText, goldText, timerText, interactTimerText, statText;
     [SerializeField] private GameObject interactPrompt, pausePanel, overheatText;
     private bool paused;
 
@@ -49,6 +49,10 @@ public class HudManager : MonoBehaviour
     {
         if(goldText != null)
             goldText.SetText("{0}g", currentGold);
+    }
+    public void ShowStats(float xp, float gold, float level, float stage)
+    {
+        statText.SetText("Level: {2} \nXP: {0} \nGold: {1} \nStage: {3}", xp, gold, level, stage);
     }
     public void PauseGame(InputAction.CallbackContext context)
     {

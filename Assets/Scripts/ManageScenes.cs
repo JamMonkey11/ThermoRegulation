@@ -23,10 +23,13 @@ public class ManageScenes : MonoBehaviour
     }
     public void completeLevel()
     {
-        // if final level
-        // win
-        // else
-        loadScene("Store");
+        if(PlayerLogic.logicInstance.stage >= 2)
+        {
+            loadScene("Victory");
+        }else
+        {
+            loadScene("Store");
+        }
     }
 
     public void SceneSwitched()

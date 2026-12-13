@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerLogic : MonoBehaviour
 {
@@ -47,10 +48,16 @@ public class PlayerLogic : MonoBehaviour
         if(sceneName != "Gameplay")
         {
             GetComponent<PlayerInput>().enabled = false;
+            stage++;
         }else
         {
             transform.position = Vector3.zero;
             GetComponent<PlayerInput>().enabled = true;
+        }
+        if(sceneName == "Death" || sceneName == "Victory")
+        {
+            HudManager.instance.ShowStats(xp, currentGold, level, stage);
+            Destroy(gameObject);
         }
 
         HudManager.instance.SetHealth(health, statsObject.maxHealth);
@@ -195,6 +202,10 @@ public class PlayerLogic : MonoBehaviour
     public void Kill()
     {
         ManageScenes.instance.loadScene("Death");
-        Destroy(gameObject);
+    }
+
+    public void IncrementStage()
+    {
+        stage += 1;
     }
 }
