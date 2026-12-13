@@ -1,3 +1,5 @@
+MADE IN UNITY 6.6 LTS
+
 # Idea
 
 * Gameplay
@@ -44,12 +46,12 @@
 - [X] Enemy pathfinding (maybe they just run at player)
 - [X] Enemy attacking
 - [X] Enemy spawning
-- [ ] Finalised enemy spawning
+- [X] Finalised enemy spawning
 - [X] Basic heat system (1-11)
 - [X] Enemy health system
 - [X] Player health system
-- [ ] Create level
-- [ ] Shop
+- [X] Create level
+- [X] Shop
 - [X] Make weapon(s)
 - [X] Make upgrades
 - [X] Interacterable objects
@@ -76,9 +78,9 @@
 - [X] Player design
 - [X] Heat source
 - [X] Environment visuals (tile map)
-- [ ] Enemy designs
+- [X] Enemy designs
 - [ ] GUI designs
-- [ ] Projectile/attack visuals
+- [X] Projectile/attack visuals
 
 * Concept
 - [X] Finalise idea of what the heatsource is
@@ -86,15 +88,15 @@
 - [X] Decide win condition(s) (time?, escape?) if any (I think there should be a win condition as it is a roguelike, escaping makes sense if we have a series of rooms rather than one open space with a time goal (will end up as a vampire survivors clone)) - Nick
 - [X] Decide what rewards are (Money and XP)
 - [X] Decide how rewards are determined (heat based?)
-- [ ] Decide how many "rounds" there will be
+- [X] Decide how many "rounds" there will be
 - [X] Decide how levels will be implemented (Randomly assorted rooms)
 
 * Make the game
 - [X] Discover the jam
 - [X] Enter the jam
 - [X] Start the game
-- [ ] Make the game
-- [ ] Publish the game :D
+- [X] Make the game
+- [X] Publish the game :D
 - [ ] Update the game
 - [ ] Create paid DLC for the game
 - [ ] Release HD remaster
