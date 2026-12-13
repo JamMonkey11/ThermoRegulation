@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerLogic : MonoBehaviour
 {
@@ -40,10 +41,20 @@ public class PlayerLogic : MonoBehaviour
         }
         if(objectInstance == null)  objectInstance = this.gameObject;
     }
-    void Start()
+    public void SceneStart(string sceneName)
     {
-        HudManager.instance.SetHealth(health, 100f);
-        HudManager.instance.SetXp(xp, 100f);
+        health = statsObject.maxHealth;
+        if(sceneName != "Gameplay")
+        {
+            GetComponent<PlayerInput>().enabled = false;
+        }else
+        {
+            transform.position = Vector3.zero;
+            GetComponent<PlayerInput>().enabled = true;
+        }
+
+        HudManager.instance.SetHealth(health, statsObject.maxHealth);
+        HudManager.instance.SetXp(xp, targetXp);
         HudManager.instance.SetGold(currentGold);
     }
     void Update()
@@ -173,5 +184,11 @@ public class PlayerLogic : MonoBehaviour
     public void SetStats(PlayerStatsObject newStatsObject)
     {
         statsObject = newStatsObject;
+    }
+
+    public void SetWeapon(GameObject newWeapon)
+    {
+        projectile = newWeapon;
+        PlayerController.instance.UpdateWeaponVisuals();
     }
 }

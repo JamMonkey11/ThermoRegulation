@@ -17,31 +17,38 @@ public class HudManager : MonoBehaviour
 
     public void SetHealth(float currentHealth, float maxHealth)
     {
-        healthText.SetText("<mspace=0.4em>{0}/{1}</mspace>", Mathf.Ceil(currentHealth), maxHealth);
+        if(healthText != null)
+            healthText.SetText("<mspace=0.4em>{0}/{1}</mspace>", Mathf.Ceil(currentHealth), maxHealth);
     }
     public void SetHeat(float trueHeat, float intHeat)
     {
-        heatText.SetText("{0}", intHeat);
+        if(heatText != null)
+            heatText.SetText("{0}", intHeat);
     }
     public void SetTimer(float time)
     {
-        float seconds = time % 60;
-        int minutes = Mathf.FloorToInt(time / 60);
-        if(minutes > 0)
+        if(timerText != null)
         {
-            timerText.SetText("<mspace=0.4em>{0}:{1:00.00}</mspace>", minutes, seconds);
-        }else
-        {
-            timerText.SetText("<mspace=0.4em>{0:0.00}</mspace>", seconds);
+            float seconds = time % 60;
+            int minutes = Mathf.FloorToInt(time / 60);
+            if(minutes > 0)
+            {
+                timerText.SetText("<mspace=0.4em>{0}:{1:00.00}</mspace>", minutes, seconds);
+            }else
+            {
+                timerText.SetText("<mspace=0.4em>{0:0.00}</mspace>", seconds);
+            }
         }
     }
     public void SetXp(float currentXp, float targetXp)
     {
-        pointText.SetText("{0}/{1}xp", Mathf.Floor(currentXp), targetXp);
+        if(pointText != null)
+            pointText.SetText("{0}/{1}xp", Mathf.Floor(currentXp), targetXp);
     }
     public void SetGold(float currentGold)
     {
-        goldText.SetText("{0}g", currentGold);
+        if(goldText != null)
+            goldText.SetText("{0}g", currentGold);
     }
     public void PauseGame(InputAction.CallbackContext context)
     {
@@ -61,7 +68,8 @@ public class HudManager : MonoBehaviour
     }
     public void ShowOverheat(bool toggle)
     {
-        overheatText.SetActive(toggle);
+        if(overheatText != null)
+            overheatText.SetActive(toggle);
     }
     public void ShowInteract(bool toggle, string interactText, float remainingtime, float totalTime)
     {

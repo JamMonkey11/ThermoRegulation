@@ -56,7 +56,11 @@ public class PlayerController : MonoBehaviour
         if(context.canceled) interactKeyHeld = false;
         // Interactions can be done with triggers, put that here
     }
-
+    public void UpdateWeaponVisuals()
+    {
+        // Incredible coding
+        weaponVisual.GetComponent<SpriteRenderer>().sprite = PlayerLogic.logicInstance.projectile.GetComponent<ProjectileLogic>().weaponSprite;
+    }
 
     private void Awake()
     {
@@ -67,8 +71,7 @@ public class PlayerController : MonoBehaviour
     }
     private void Start()
     {
-        // Incredible coding
-        weaponVisual.GetComponent<SpriteRenderer>().sprite = PlayerLogic.logicInstance.projectile.GetComponent<ProjectileLogic>().weaponSprite;
+        UpdateWeaponVisuals();
     }
     private void FixedUpdate()
     {
