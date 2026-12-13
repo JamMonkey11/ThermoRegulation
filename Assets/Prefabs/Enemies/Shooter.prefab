@@ -132,14 +132,14 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
+    pivot: {x: 0.3125, y: 0.3125}
     oldSize: {x: 1.375, y: 1.1875}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.7, y: 0.7}
   m_EdgeRadius: 0
 --- !u!50 &5950209419244489081
 Rigidbody2D:
@@ -189,7 +189,7 @@ MonoBehaviour:
   projectile: {fileID: 5873971993535362381, guid: 726fdee7e73bd634fa7a6cf24aa97f37, type: 3}
   chaseMaxDistance: 15
   chaseMinDistance: 8
-  fleeDistance: 5
+  fleeDistance: 2
   attackDistance: 10
   attackWhileFleeing: 0
   xpValue: 15

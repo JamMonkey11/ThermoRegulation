@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MultMoveSpeed
   m_EditorClassIdentifier: Assembly-CSharp::StatChange
   upgradeName: Aerodynamics
-  upgradeDescription: Increase movement speed by 10%.
+  upgradeDescription: Increase movement speed by 25%.
   statChanged: 3
   statType: 1
-  amount: 1.1
+  amount: 1.25

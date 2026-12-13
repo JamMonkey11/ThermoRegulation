@@ -15,6 +15,6 @@ MonoBehaviour:
   maxHealth: 100
   healthRegen: 1
   attackSpeed: 1
-  movementSpeed: 5
+  movementSpeed: 6
   pointModifier: 1
   interactSpeed: 1

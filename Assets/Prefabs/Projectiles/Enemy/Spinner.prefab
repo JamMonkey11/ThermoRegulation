@@ -84,8 +84,8 @@ SpriteRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
-  m_Color: {r: 1, g: 0.47304577, b: 0.6383751, a: 0.5019608}
+  m_Sprite: {fileID: -8792686192643776456, guid: aa67b07be8dafc047ae914c2df9961a8, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -107,6 +107,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1a63a68f660ac640af72fbaa2ae9ae6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  weaponName: 
+  weaponDescription: 
+  weaponCost: 0
+  weaponSprite: {fileID: 0}
   friendly: 0
   persistOnNoPierce: 1
   pierce: -1
